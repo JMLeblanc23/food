@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-11-29T16:26:18+00:00",
-  "itemCount": 4972,
+  "generatedAt": "2026-11-29T19:28:16+00:00",
+  "itemCount": 4982,
   "schemaVersion": 1,
   "venueCount": 80,
   "venues": [
@@ -16660,7 +16660,7 @@
       "items": [
         {
           "category": null,
-          "description": null,
+          "description": "Birria is a Mexican dish from the state of Jalisco. Served with corn tortillas, onion, and lime.",
           "name": "Rock Tacos Plate",
           "price": "$15.00+"
         },
@@ -16678,15 +16678,21 @@
         },
         {
           "category": null,
+          "description": "30 traditional tacos with choice of 3 meats. 10 tacos of each meat. Served with onions, cilantro, and grilled onions. Perfect for your next party.",
+          "name": "30 taco Box",
+          "price": "$80.00"
+        },
+        {
+          "category": null,
           "description": "We fused a quesadilla with our tradicional tacos for a unique taco experience. We make a quesadilla then top it like we do our tradicional tacos. The plate comes with 3 quesatacos",
           "name": "Quesataco Plate",
           "price": "$13.00"
         },
         {
           "category": null,
-          "description": "12 inch flour tortilla filled with rice, beans, choice of meat, fresh onions/cilantro, rolled up and pan toasted, then to top it off we roll it into a crispy cheese costra/scab",
-          "name": "Dog House Burrito",
-          "price": "$13.50+"
+          "description": "Texas toast filled with melted chihuaha cheese, birria, onions, cilantro, and served with a side of consome and fries. Not your typical grilled cheese!!",
+          "name": "Birria Grilled Cheese",
+          "price": "$15.00+"
         },
         {
           "category": null,
@@ -16696,15 +16702,51 @@
         },
         {
           "category": null,
-          "description": "Texas toast filled with melted chihuaha cheese, birria, onions, cilantro, and served with a side of consome and fries. Not your typical grilled cheese!!",
-          "name": "Birria Grilled Cheese",
-          "price": "$15.00+"
+          "description": "House made chips, beans, choice of meat. Topped with our paco cheese, lettuce, and sliced jalape\u00f1os",
+          "name": "Paco Nachos",
+          "price": "$14.50"
         },
         {
-          "category": "Catering items",
-          "description": "30 traditional tacos with choice of 3 meats. 10 tacos of each meat. Served with onions, cilantro, and grilled onions. Perfect for your next party.",
-          "name": "30 taco Box",
-          "price": "$90.00+"
+          "category": null,
+          "description": null,
+          "name": "Chips",
+          "price": "$4.00"
+        },
+        {
+          "category": null,
+          "description": "Our delicious cheese dip served with order of tortilla chips",
+          "name": "Cheese Dip",
+          "price": "$7.00"
+        },
+        {
+          "category": null,
+          "description": "Our delicious cheese dip mixed with our house-made chorizo and served with order of tortilla chips",
+          "name": "Choriqueso",
+          "price": "$9.00"
+        },
+        {
+          "category": null,
+          "description": "House-made Guacamole served with tortilla chips",
+          "name": "Guacamole",
+          "price": "$7.50"
+        },
+        {
+          "category": null,
+          "description": "Our house made chicharrones served with our fresh jitomate salsa",
+          "name": "Paco Chicharones",
+          "price": "$8.50"
+        },
+        {
+          "category": null,
+          "description": "Delicious fries served with cheese dip and your choice of meat. Topped with fresh onions, cilantro, queso fresco, and sprinkled Taki crumbs.",
+          "name": "Loaded Paco Fries",
+          "price": "$13.95"
+        },
+        {
+          "category": null,
+          "description": "Simultaneously tender and crispy, these sumptuous hunks of ribeye steak are fried in lard until they turn a deep golden color of eat me!",
+          "name": "Paco Tacos Plate",
+          "price": "$16.00"
         },
         {
           "category": null,
@@ -16714,9 +16756,15 @@
         },
         {
           "category": null,
-          "description": "The name of the dish literally translates to \"drowned tacos\" because the taco are \"Drowned\" in our jitomate salsa. 3 tacos filled with chicken tinga topped with shredded lettuce, sour cream, and sprinkled with queso fresco then drowned with jitomate salsa",
+          "description": "The name of the dish literally translates to drowned tacos because the taco are \"Drowned\" in our jitomate salsa. 3 tacos filled with chicken tinga topped with shredded lettuce, sour cream, and sprinkled with queso fresco then drowned with jitomate salsa",
           "name": "Tacos Ahogados",
           "price": "$13.00"
+        },
+        {
+          "category": null,
+          "description": "12 inch flour tortilla filled with rice, beans, choice of meat, fresh onions/cilantro, rolled up and pan toasted, then to top it off we roll it into a crispy cheese costra/scab",
+          "name": "Dog House Burrito",
+          "price": "$13.50+"
         },
         {
           "category": null,
@@ -16738,7 +16786,7 @@
         },
         {
           "category": null,
-          "description": "A flour tortilla with your choice of meat with cheese, heated on a comal and served with our house grilled onions. The name is either a reference to the white flour used, or its creation, when two women from the united states asked a Mexico City taqueria for a Mexican dish but disliked corn tortillas",
+          "description": "A flour tortilla with your choice of meat with cheese, heated on a comal and served with our house grilled onions.",
           "name": "Penny",
           "price": "$11.50+"
         },
@@ -16780,14 +16828,14 @@
         },
         {
           "category": null,
-          "description": "Deliciuos sweet plantains. Served with choice of condensed milk or mexican crema.",
-          "name": "Plantains",
-          "price": "$7.00"
+          "description": "Our a la carte option for our ribeye taco.",
+          "name": "Paco Taco Single",
+          "price": "$8.25"
         },
         {
           "category": null,
-          "description": "Our version of Mexico's most popular dessert. Served with a side of lechera.",
-          "name": "Churros",
+          "description": "Deliciuos sweet plantains. Served with choice of condensed milk or mexican crema.",
+          "name": "Plantains",
           "price": "$7.00"
         },
         {
@@ -16804,8 +16852,8 @@
         },
         {
           "category": null,
-          "description": "Consome refers to the clarified liquid that results from long cooking process of birria",
-          "name": "Consome",
+          "description": "Consom\u00e9 refers to the clarified liquid that results from long cooking process of birria",
+          "name": "Consom\u00e9",
           "price": "$2.50"
         },
         {
@@ -16818,13 +16866,13 @@
           "category": null,
           "description": null,
           "name": "2oz Sour Cream",
-          "price": "$3.25+"
+          "price": "$1.25"
         },
         {
           "category": null,
           "description": null,
           "name": "2oz Shredded Cheese",
-          "price": "$2.75+"
+          "price": "$1.50+"
         },
         {
           "category": null,
@@ -16882,6 +16930,18 @@
         },
         {
           "category": null,
+          "description": "Horchata, is a name given to various flavoured plant milk beverages of similar taste and appearance. In Mexico and other parts of the Americas the base is white rice",
+          "name": "Horchata",
+          "price": "$4.00"
+        },
+        {
+          "category": null,
+          "description": "Agua de flor de Jamaica, also called agua de Jamaica and rosa de Jamaica, is popular in Mexico, Central America, and parts of South America and the Caribbean.",
+          "name": "Jamaica",
+          "price": "$4.00+"
+        },
+        {
+          "category": "Catering items",
           "description": "Grilled Chicken Paco Bowl Wednesday Special.",
           "name": "Paco Bowl Special",
           "price": "$9.00"
@@ -16908,7 +16968,7 @@
       "key": "pacos tacos",
       "name": "Paco's Tacos",
       "sourceURL": "https://pacostacos.la/menu",
-      "verifiedAt": "2026-10-18T15:18:46+00:00"
+      "verifiedAt": "2026-11-29T19:27:37+00:00"
     },
     {
       "items": [
