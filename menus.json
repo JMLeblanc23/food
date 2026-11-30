@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-11-30T16:43:29+00:00",
-  "itemCount": 5006,
+  "generatedAt": "2026-11-30T20:08:36+00:00",
+  "itemCount": 5000,
   "schemaVersion": 1,
   "venueCount": 82,
   "venues": [
@@ -17628,8 +17628,8 @@
         },
         {
           "category": "Appetizers",
-          "description": "Giardiniera aioli, country ham",
-          "name": "Fried Cauliflower",
+          "description": "Grilled Halloumi Cheese, Honey Pistachio Gremolata, Mint",
+          "name": "Harissa Roasted Carrots",
           "price": "$15.00"
         },
         {
@@ -17652,8 +17652,8 @@
         },
         {
           "category": "Appetizers",
-          "description": "Poblano & bacon creamed corn, crispy okra",
-          "name": "Grilled Gulf Shrimp",
+          "description": "Apple, White Wine, Whole Grain Mustard, Creme Fraiche, Tarragon, Grilled Focaccia",
+          "name": "Mussels",
           "price": "$19.00"
         },
         {
@@ -17676,8 +17676,8 @@
         },
         {
           "category": "Soups & Salads",
-          "description": "Summer squash, burrata, basil, croutons, roasted vidalia onion vinaigrette",
-          "name": "Creole Tomato Salad",
+          "description": "Goat Cheese, Hibiscus Vinaigrette, Beet Quinoa, Candied Pumpkin Seeds, Micro Greens",
+          "name": "Roasted Beet & Delicata Squash",
           "price": "$18.00"
         },
         {
@@ -17706,15 +17706,15 @@
         },
         {
           "category": "Entrees",
-          "description": "Succotash of farro, corn, and lima beans, orange marmalade, pork reduction",
+          "description": "Braised Greens, Bourbon Sweet Potato Mash, Citrus Pork Glaze",
           "name": "Smoked Pork Chop",
-          "price": "$38.00"
+          "price": "$41.00"
         },
         {
           "category": "Entrees",
-          "description": "Ratatouille of squash, zucchini, eggplant, tomato, vidalia onions, bell peppers, cavatelli pasta, goat cheese, pine nuts & microgreens",
+          "description": "Roasted Butternut Squash, Oyster Mushrooms, Brussels Sprouts, Fingerling Potatoes, Pecan Pesto",
           "name": "Roasted Airline Chicken Breast",
-          "price": "$33.00"
+          "price": "$34.00"
         },
         {
           "category": "Entrees",
@@ -17727,6 +17727,12 @@
           "description": "Steak fries, sauteed broccolini, romesco sauce, chimichurri sauce",
           "name": "Grilled Hanger Steak",
           "price": "$56.00"
+        },
+        {
+          "category": "Entrees",
+          "description": "Artichoke Stuffing, Creamy Spinach Couscous, Grilled Asparagus, Lemon Caper Butter Sauce",
+          "name": "Baked Redfish",
+          "price": "$41.00"
         },
         {
           "category": "Dessert",
@@ -17789,16 +17795,10 @@
           "price": "$15.00"
         },
         {
-          "category": "Appetizers",
-          "description": "Black garlic whipped goat cheese, salsa matcha, fried tortilla strips, lime, mint, cilantro",
-          "name": "Grilled Broccoli",
-          "price": "$16.00"
-        },
-        {
           "category": "Soups & Salads",
-          "description": "LA strawberries, manchego cheese, crispy country ham, sherry & mustard vinaigrette",
-          "name": "Strawberry & Arugula Salad",
-          "price": "$15.00"
+          "description": "Goat Cheese, Hibiscus Vinaigrette, Beet Quinoa, Candied Pumkin Seeds, Micro Greens",
+          "name": "Roasted Beets & Delicata Squash",
+          "price": "$18.00"
         },
         {
           "category": "Entrees",
@@ -17820,9 +17820,9 @@
         },
         {
           "category": "Entrees",
-          "description": null,
+          "description": "MARKET PRICE",
           "name": "Omelette Du Jour",
-          "price": "MARKET PRICE"
+          "price": "$21.00"
         },
         {
           "category": "Entrees",
@@ -17873,100 +17873,64 @@
           "price": "$6.00"
         },
         {
-          "category": "August, 2026 $35, Three Course Brunch",
-          "description": "2 COURSE PAIRING",
-          "name": "OPTIONAL WINE PAIRING",
+          "category": "Three Course Brunch",
+          "description": "August, 2026. First Course choice of: Buttermilk Biscuits & Gravy, Smashed Avocado Toast, Seeded Bread with Smoked Salmon, Radishes, Salsa Matcha, Sprouts, Gumbo or Soup du Jour. Second Course choice of: Stuffed Blueberry & Whipped Ricotta French Toast, Boudin & Biscuits Benedict. Third Course choice of: Gelato or Sorbet du Jour",
+          "name": "Three Course Brunch",
+          "price": "$35"
+        },
+        {
+          "category": "Three Course Brunch",
+          "description": "2 course pairing",
+          "name": "Optional Wine Pairing (Brunch)",
           "price": "$20.00"
         },
         {
-          "category": "August, 2026 $35, Three Course Brunch",
-          "description": null,
-          "name": "BUTTERMILK BISCUITS & GRAVY",
-          "price": null
-        },
-        {
-          "category": "August, 2026 $35, Three Course Brunch",
-          "description": null,
-          "name": "SMASHED AVOCADO TOAST",
-          "price": null
-        },
-        {
-          "category": "August, 2026 $35, Three Course Brunch",
-          "description": null,
-          "name": "SEEDED BREAD WITH SMOKED SALMON, RADISHES, SALSA MATCHA, SPROUTS",
-          "price": null
-        },
-        {
-          "category": "August, 2026 $35, Three Course Brunch",
-          "description": null,
-          "name": "GUMBO or SOUP DU JOUR",
-          "price": null
-        },
-        {
-          "category": "August, 2026 $35, Three Course Brunch",
-          "description": "TOASTED ALMONDS",
-          "name": "STUFFED BLUEBERRY & WHIPPED RICOTTA FRENCH TOAST",
+          "category": "Three Course Brunch",
+          "description": "Toasted almonds",
+          "name": "Stuffed Blueberry & Whipped Ricotta French Toast",
           "price": "$35.00"
         },
         {
-          "category": "August, 2026 $35, Three Course Brunch",
-          "description": "TWO PIECES OF CRISPY BOUDIN ON TOP OF BUTTERMILK BISCUITS WITH CRYSTAL HOLLANDAISE AND TWO POACHED EGGS",
-          "name": "BOUDIN & BISCUITS BENEDICT",
+          "category": "Three Course Brunch",
+          "description": "Two pieces of crispy boudin on top of buttermilk biscuits with Crystal Hollandaise and two poached eggs",
+          "name": "Boudin & Biscuits Benedict",
           "price": "$35.00"
         },
         {
-          "category": "August, 2026 $35, Three Course Brunch",
-          "description": null,
-          "name": "Gelato or Sorbet Du Jour",
-          "price": null
+          "category": "Three Course Dinner",
+          "description": "August, 2026. Price depends on entree choice. First Course choice of: Grilled Eggplant, Crab Cake, Mixed Green Salad, Gumbo or Soup du Jour. Second Course choice of: Grilled Lamb Chops, Pasta Alla Vodka, Artichoke Stuffed Redfish. Third Course: Peach Upside Down Cake",
+          "name": "Three Course Dinner",
+          "price": "$49 - $58"
         },
         {
-          "category": "Three course dinner, August 2026",
-          "description": "SHISHITO PEPPERS, STRACCIATELLA CHEESE, FOCACCIA",
-          "name": "GRILLED EGGPLANT",
-          "price": null
+          "category": "Three Course Dinner",
+          "description": "3 course pairing",
+          "name": "Optional Wine Pairing (Dinner)",
+          "price": "$25.00"
         },
         {
-          "category": "Three course dinner, August 2026",
-          "description": "WITH PICKLED RAMP TARTAR, SPROUTS",
-          "name": "CRAB CAKE",
-          "price": null
-        },
-        {
-          "category": "Three course dinner, August 2026",
-          "description": "FINE HERBS, VAUDOUVAN ALMONDS, FARMERS\u2019 CHEESE, BANYULS VINAIGRETTE",
-          "name": "MIXED GREEN SALAD",
-          "price": null
-        },
-        {
-          "category": "Three course dinner, August 2026",
-          "description": "HUMMUS, BABA GHANOUSH, PITA CHIPS, POMERGRANTE MOLASSES",
-          "name": "GRILLED LAMB CHOPS",
+          "category": "Three Course Dinner",
+          "description": "Hummus, baba ghanoush, pita chips, pomeragrante molasses",
+          "name": "Grilled Lamb Chops",
           "price": "$58.00"
         },
         {
-          "category": "Three course dinner, August 2026",
-          "description": "ITALIAN SAUSAGE, RICOTTA CHEESE, CALABRIAN CHILIS, CRESTE DI GALLO PASTA",
-          "name": "PASTA ALLA VODKA",
+          "category": "Three Course Dinner",
+          "description": "Italian sausage, ricotta cheese, calabrian chilis, creste di gallo pasta",
+          "name": "Pasta Alla Vodka",
           "price": "$49.00"
         },
         {
-          "category": "Three course dinner, August 2026",
-          "description": "WITH CREAMY SPINACH COUS COUS, GRILLED ASPARAGUS, LEMON CAPER BUTTER SAUCE",
-          "name": "ARTICHOKE STUFFED REDFISH",
+          "category": "Three Course Dinner",
+          "description": "With creamy spinach cous cous, grilled asparagus, lemon caper butter sauce",
+          "name": "Artichoke Stuffed Redfish",
           "price": "$54.00"
-        },
-        {
-          "category": "Three course dinner, August 2026",
-          "description": "CARAMELIZED PEACHES, SWEET AND BUTTERY CORNBREAD, VANILLA ICE CREAM",
-          "name": "PEACH UPSIDE DOWN CAKE",
-          "price": null
         }
       ],
       "key": "patois",
       "name": "Patois",
       "sourceURL": "https://www.patoisnola.com/new-orleans-uptown-patois-food-menu",
-      "verifiedAt": "2026-10-19T19:53:50+00:00"
+      "verifiedAt": "2026-11-30T20:07:51+00:00"
     },
     {
       "items": [
@@ -18508,7 +18472,7 @@
       "key": "paulies italian deli",
       "name": "Paulie's Italian Deli",
       "sourceURL": "https://www.pauliesneworleans.com/menu-1",
-      "verifiedAt": "2026-10-19T19:54:05+00:00"
+      "verifiedAt": "2026-11-30T20:07:51+00:00"
     },
     {
       "items": [
@@ -18672,7 +18636,7 @@
       "key": "pepperoni rays",
       "name": "Pepperoni Ray\u2019s",
       "sourceURL": "https://www.pepperonirays.net/",
-      "verifiedAt": "2026-10-19T19:54:08+00:00"
+      "verifiedAt": "2026-11-30T20:07:51+00:00"
     },
     {
       "items": [
