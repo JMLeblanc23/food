@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-11-30T13:42:11+00:00",
-  "itemCount": 4982,
+  "generatedAt": "2026-11-30T16:43:29+00:00",
+  "itemCount": 5006,
   "schemaVersion": 1,
-  "venueCount": 80,
+  "venueCount": 82,
   "venues": [
     {
       "items": [
@@ -17445,6 +17445,166 @@
       "name": "Papi's",
       "sourceURL": "https://www.papis504.com/menus",
       "verifiedAt": "2026-10-18T22:08:03+00:00"
+    },
+    {
+      "items": [
+        {
+          "category": "Monday Red Beans & Rice",
+          "description": "Homemade Fresh Red Beans. A New Orleans Tradition. Each plate comes w/ cornbread till we run out. Call 504-305-6422 after 4pm to check cornbread availability. Cornbread Only Available on Mondays.",
+          "name": "Red Beans & Rice",
+          "price": null
+        },
+        {
+          "category": "Bundle & Save",
+          "description": "Choose your favorite Po-Boy and get a second Po-Boy for $10! Both Poboys will be dressed the same way.",
+          "name": "Bundle Poboys",
+          "price": null
+        },
+        {
+          "category": "Kenner Online Soda",
+          "description": null,
+          "name": "Barq's Root Beer Glass Bottle",
+          "price": "$3.00"
+        },
+        {
+          "category": "Kenner Online Soda",
+          "description": null,
+          "name": "Barq's Red Cream Soda 20oz",
+          "price": "$3.00"
+        },
+        {
+          "category": "Kenner Online Soda",
+          "description": "Soda. Pop. Soft drink. Sparkling beverage. Whatever you call it, nothing compares to the refreshing, crisp taste of Coca-Cola Original Taste, the delicious soda you know and love. Enjoy with friends, on the go or with a meal. Whatever the occasion, wherever you are, Coca-Cola Original Taste makes life's special moments a little bit better. Every sip, every \u201cahhh,\u201d every smile\u2014find that feeling with Coca-Cola Original Taste. Best enjoyed ice-cold for maximum refreshment. Grab a Coca-Cola Original Taste, take a sip and find your \u201cahhh\u201d moment. Enjoy Coca-Cola Original Taste.",
+          "name": "Coca-Cola 20oz",
+          "price": "$3.00"
+        },
+        {
+          "category": "Kenner Online Soda",
+          "description": "Calories per Serving: 0 - Soda. Pop. Soft drink. Sparkling beverage. Whatever you call it, nothing compares to the refreshing, crisp taste of Coca-Cola Zero Sugar. Enjoy with friends, on the go or with a meal. Whatever the occasion, wherever you are, Coca-Cola Zero Sugar makes life's special moments a little bit better. Every sip, every \u201cahhh,\u201d every smile\u2014find that feeling with Coca-Cola Zero Sugar. Best enjoyed ice-cold for maximum refreshment. Grab a Coca-Cola Zero Sugar, take a sip and find your \u201cahhh\u201d moment. Enjoy Coca-Cola Zero Sugar.",
+          "name": "Coca-Cola Zero Sugar 20oz",
+          "price": "$3.00"
+        },
+        {
+          "category": "Kenner Online Soda",
+          "description": "Calories per Serving: 0 - This is the one and only Diet Coke\u2014your everyday wing (wo)man, your deliciously fizzy go-to companion. This is the kind of sugar-free soda that you want throughout your day. Whether you\u2019re looking for a tasty way to start your day or to refresh your afternoon, you'll never be lost with a Diet Coke. It\u2019s a crisp, cold flavor that gets you excited, so when you want a diet soda, think Diet Coke. Because Diet Coke is an original, just like you. Oh yeah, and it\u2019s incredibly refreshing. Always.",
+          "name": "Diet Coke 20oz",
+          "price": "$3.00"
+        },
+        {
+          "category": "Kenner Online Soda",
+          "description": null,
+          "name": "Coca-Cola Glass Bottle 12oz",
+          "price": "$3.00"
+        },
+        {
+          "category": "Kenner Online Soda",
+          "description": "Calories per Serving: 230 - You've got a thirst. And it can't be quenched by just any citrus soda. You need a taste that stands apart, that cuts through the noise so you can make your mark. Sprite\u2019s cool and crisp lemon-lime flavor will keep you invigorated and inspired. You know why? Because Sprite keeps it real just like you when pursuing your passions. No caffeine. Just you, an iconic flavor, and whatever you can think of next.\u00e2\u20ac\u2039So, pick up a 20oz bottle of caffeine-free Sprite soda today and make your mark.",
+          "name": "Sprite 20oz",
+          "price": "$3.00"
+        },
+        {
+          "category": "Kenner Online Soda",
+          "description": "Calories per Serving: 140 - You've got a thirst. And it can't be quenched by just any citrus soda. You need a taste that stands apart, that cuts through the noise so you can make your mark. Sprite\u2019s cool and crisp lemon-lime flavor will keep you invigorated and inspired. You know why? Because Sprite keeps it real just like you when pursuing your passions. No caffeine. Just you, an iconic flavor, and whatever you can think of next.\u00e2\u20ac\u2039So, pick up a 355ml glass bottle of caffeine-free Sprite soda today and make your ma",
+          "name": "Sprite Glass Bottle 12oz",
+          "price": "$3.00"
+        },
+        {
+          "category": "Kenner Online Soda",
+          "description": "Gold Peak is real brewed tea made from tea leaves picked for peak taste - enjoy Gold Peak Sweet Tea made with real cane sugar. Perfect for the whole family, these convenient bottles let you take real brewed tea wherever you go. Gold Peak Real Brewed Tea has a variety of flavors that pair marvelously with any family occasion, from backyard get-togethers, to holiday traditions, to weekend getaways. Real Brewed. Real Tea. Real Good.",
+          "name": "Gold Peak Sweet Tea 18.5oz",
+          "price": "$3.00"
+        },
+        {
+          "category": "Kenner Online Soda",
+          "description": "Calories per Serving: 0 - every drop of smartwater tastes pure and will leave you feeling refreshed. it\u2019s everything you want from a bottled water\u2014pure, hydrating and crisp. it might be thanks to the fact that it\u2019s vapor-distilled through a process inspired by the clouds. or the fact that we\u2019ve added electrolytes for taste. either way, you can bet on a premium water experience with every bottle. so whenever you\u2019re on the move, working out or need a quiet moment for yourself, smartwater is a smart way to hydrate.",
+          "name": "Smartwater 20oz",
+          "price": "$3.00"
+        }
+      ],
+      "key": "parrans po boys uptown",
+      "name": "Parran's Po-Boys Uptown",
+      "sourceURL": "https://www.parranspoboys.com/menu/parranspoboysofkenner",
+      "verifiedAt": "2026-11-30T16:42:50+00:00"
+    },
+    {
+      "items": [
+        {
+          "category": "Monday Red Beans & Rice",
+          "description": "Homemade Fresh Red Beans. A New Orleans Tradition. Each plate comes w/ cornbread till we run out. Call 504-305-6422 after 4pm to check cornbread availability. Cornbread Only Available on Mondays.",
+          "name": "Red Beans & Rice",
+          "price": null
+        },
+        {
+          "category": "Bundle & Save",
+          "description": "Choose your favorite Po-Boy and get a second Po-Boy for $10! Both Poboys will be dressed the same way.",
+          "name": "Bundle Poboys",
+          "price": null
+        },
+        {
+          "category": "Kenner Online Soda",
+          "description": null,
+          "name": "Barq's Root Beer Glass Bottle",
+          "price": "$3.00"
+        },
+        {
+          "category": "Kenner Online Soda",
+          "description": null,
+          "name": "Barq's Red Cream Soda 20oz",
+          "price": "$3.00"
+        },
+        {
+          "category": "Kenner Online Soda",
+          "description": "Soda. Pop. Soft drink. Sparkling beverage. Whatever you call it, nothing compares to the refreshing, crisp taste of Coca-Cola Original Taste, the delicious soda you know and love. Enjoy with friends, on the go or with a meal. Whatever the occasion, wherever you are, Coca-Cola Original Taste makes life\u2019s special moments a little bit better. Every sip, every \u201cahhh,\u201d every smile\u2014find that feeling with Coca-Cola Original Taste. Best enjoyed ice-cold for maximum refreshment. Grab a Coca-Cola Original Taste, take a sip and find your \u201cahhh\u201d moment. Enjoy Coca-Cola Original Taste.",
+          "name": "Coca-Cola 20oz",
+          "price": "$3.00"
+        },
+        {
+          "category": "Kenner Online Soda",
+          "description": "Calories per Serving: 0 - Soda. Pop. Soft drink. Sparkling beverage. Whatever you call it, nothing compares to the refreshing, crisp taste of Coca-Cola Zero Sugar. Enjoy with friends, on the go or with a meal. Whatever the occasion, wherever you are, Coca-Cola Zero Sugar makes life\u2019s special moments a little bit better. Every sip, every \u201cahhh,\u201d every smile\u2014find that feeling with Coca-Cola Zero Sugar. Best enjoyed ice-cold for maximum refreshment. Grab a Coca-Cola Zero Sugar, take a sip and find your \u201cahhh\u201d moment. Enjoy Coca-Cola Zero Sugar.",
+          "name": "Coca-Cola Zero Sugar 20oz",
+          "price": "$3.00"
+        },
+        {
+          "category": "Kenner Online Soda",
+          "description": "Calories per Serving: 0 - This is the one and only Diet Coke\u2014your everyday wing (wo)man, your deliciously fizzy go-to companion. This is the kind of sugar-free soda that you want throughout your day. Whether you\u2019re looking for a tasty way to start your day or to refresh your afternoon, you'll never be lost with a Diet Coke. It\u2019s a crisp, cold flavor that gets you excited, so when you want a diet soda, think Diet Coke. Because Diet Coke is an original, just like you. Oh yeah, and it\u2019s incredibly refreshing. Always.",
+          "name": "Diet Coke 20oz",
+          "price": "$3.00"
+        },
+        {
+          "category": "Kenner Online Soda",
+          "description": null,
+          "name": "Coca-Cola Glass Bottle 12oz",
+          "price": "$3.00"
+        },
+        {
+          "category": "Kenner Online Soda",
+          "description": "Calories per Serving: 230 - You've got a thirst. And it can't be quenched by just any citrus soda. You need a taste that stands apart, that cuts through the noise so you can make your mark. Sprite\u2019s cool and crisp lemon-lime flavor will keep you invigorated and inspired. You know why? Because Sprite keeps it real just like you when pursuing your passions. No caffeine. Just you, an iconic flavor, and whatever you can think of next. So, pick up a 20oz bottle of caffeine-free Sprite soda today and make your mark.",
+          "name": "Sprite 20oz",
+          "price": "$3.00"
+        },
+        {
+          "category": "Kenner Online Soda",
+          "description": "Calories per Serving: 140 - You've got a thirst. And it can't be quenched by just any citrus soda. You need a taste that stands apart, that cuts through the noise so you can make your mark. Sprite\u2019s cool and crisp lemon-lime flavor will keep you invigorated and inspired. You know why? Because Sprite keeps it real just like you when pursuing your passions. No caffeine. Just you, an iconic flavor, and whatever you can think of next. So, pick up a 355ml glass bottle of caffeine-free Sprite soda today and make your ma",
+          "name": "Sprite Glass Bottle 12oz",
+          "price": "$3.00"
+        },
+        {
+          "category": "Kenner Online Soda",
+          "description": "Gold Peak is real brewed tea made from tea leaves picked for peak taste - enjoy Gold Peak Sweet Tea made with real cane sugar. Perfect for the whole family, these convenient bottles let you take real brewed tea wherever you go. Gold Peak Real Brewed Tea has a variety of flavors that pair marvelously with any family occasion, from backyard get-togethers, to holiday traditions, to weekend getaways. Real Brewed. Real Tea. Real Good.",
+          "name": "Gold Peak Sweet Tea 18.5oz",
+          "price": "$3.00"
+        },
+        {
+          "category": "Kenner Online Soda",
+          "description": "Calories per Serving: 0 - every drop of smartwater tastes pure and will leave you feeling refreshed. it\u2019s everything you want from a bottled water\u2014pure, hydrating and crisp. it might be thanks to the fact that it\u2019s vapor-distilled through a process inspired by the clouds. or the fact that we\u2019ve added electrolytes for taste. either way, you can bet on a premium water experience with every bottle. so whenever you\u2019re on the move, working out or need a quiet moment for yourself, smartwater is a smart way to hydrate.",
+          "name": "Smartwater 20oz",
+          "price": "$3.00"
+        }
+      ],
+      "key": "parrans poboys",
+      "name": "Parran's Poboys",
+      "sourceURL": "https://www.parranspoboys.com/menu/parranspoboysofkenner",
+      "verifiedAt": "2026-11-30T16:42:56+00:00"
     },
     {
       "items": [
