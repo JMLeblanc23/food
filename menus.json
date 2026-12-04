@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-04T13:20:24+00:00",
-  "itemCount": 5000,
+  "generatedAt": "2026-12-04T16:41:47+00:00",
+  "itemCount": 5025,
   "schemaVersion": 1,
-  "venueCount": 82,
+  "venueCount": 83,
   "venues": [
     {
       "items": [
@@ -20597,6 +20597,164 @@
       "name": "Public Service",
       "sourceURL": "https://www.publicservicenola.com/",
       "verifiedAt": "2026-10-22T00:48:31+00:00"
+    },
+    {
+      "items": [
+        {
+          "category": "Featured Items",
+          "description": null,
+          "name": "Big Buford\u00ae Combo",
+          "price": "$11.19+"
+        },
+        {
+          "category": "Featured Items",
+          "description": null,
+          "name": "Big Buford\u00ae",
+          "price": "$6.99+"
+        },
+        {
+          "category": "Featured Items",
+          "description": null,
+          "name": "10pc Classic Wings Combo",
+          "price": "$17.69+"
+        },
+        {
+          "category": "Featured Items",
+          "description": null,
+          "name": "Baconzilla!\u00ae Combo",
+          "price": "$12.19+"
+        },
+        {
+          "category": "Featured Items",
+          "description": null,
+          "name": "Smoky BBQ Bacon Buford Combo",
+          "price": "$11.89+"
+        },
+        {
+          "category": "Featured Items",
+          "description": null,
+          "name": "Fry-Seasoned Tenders Combo",
+          "price": null
+        },
+        {
+          "category": "Featured Items",
+          "description": null,
+          "name": "Cheesy 80's Bacon Buford Combo",
+          "price": "$11.49+"
+        },
+        {
+          "category": "Featured Items",
+          "description": null,
+          "name": "5pc Classic Wings Combo",
+          "price": "$11.69+"
+        },
+        {
+          "category": "Featured Items",
+          "description": null,
+          "name": "Crispy Garlic Swiss Clucker Combo",
+          "price": "$9.99+"
+        },
+        {
+          "category": "Featured Items",
+          "description": null,
+          "name": "Choose Two and Save Combo",
+          "price": "$4.00+"
+        },
+        {
+          "category": "Featured Items",
+          "description": null,
+          "name": "10 Piece Classic Wings",
+          "price": "$10.00"
+        },
+        {
+          "category": "Featured Items",
+          "description": null,
+          "name": "Classic Double Burger Combo",
+          "price": "$8.49+"
+        },
+        {
+          "category": "Featured Items",
+          "description": null,
+          "name": "Grilled Cheesy Bacon Clucker Combo",
+          "price": "$11.19+"
+        },
+        {
+          "category": "Featured Items",
+          "description": null,
+          "name": "Fry Lover's Double Combo",
+          "price": "$8.69+"
+        },
+        {
+          "category": "Featured Items",
+          "description": null,
+          "name": "Spicy Chicken Sandwich Combo",
+          "price": "$8.19+"
+        },
+        {
+          "category": "Featured Items",
+          "description": null,
+          "name": "Finish Line Burger Combo",
+          "price": "$10.69+"
+        },
+        {
+          "category": "Featured Items",
+          "description": null,
+          "name": "Bayou Tender Stack Combo",
+          "price": "$7.99+"
+        },
+        {
+          "category": "Featured Items",
+          "description": null,
+          "name": "Smoky BBQ Bacon Buford",
+          "price": "$7.99+"
+        },
+        {
+          "category": "Featured Items",
+          "description": null,
+          "name": "Deep Sea Double\u00ae Combo",
+          "price": "$9.49+"
+        },
+        {
+          "category": "Featured Items",
+          "description": null,
+          "name": "Cheesy 80's Bacon Buford",
+          "price": "$7.49+"
+        },
+        {
+          "category": "Featured Items",
+          "description": null,
+          "name": "Chicken Bites Box Combo",
+          "price": "$6.49+"
+        },
+        {
+          "category": "Featured Items",
+          "description": null,
+          "name": "Classic Burger Combo",
+          "price": "$7.29+"
+        },
+        {
+          "category": "Featured Items",
+          "description": null,
+          "name": "Bayou Tender Stack",
+          "price": "$6.49+"
+        },
+        {
+          "category": "Featured Items",
+          "description": null,
+          "name": "Cheese Champ Combo",
+          "price": "$9.69+"
+        },
+        {
+          "category": "Featured Items",
+          "description": null,
+          "name": "Choose Two and Save",
+          "price": null
+        }
+      ],
+      "key": "rallys",
+      "name": "Rally's",
+      "sourceURL": "https://checkersandrallys.com/location/rally-s-7407-n-broad-st-293843",
+      "verifiedAt": "2026-12-04T16:41:28+00:00"
     },
     {
       "items": [
