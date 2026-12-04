@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-04T19:43:13+00:00",
-  "itemCount": 5025,
+  "generatedAt": "2026-12-04T23:22:40+00:00",
+  "itemCount": 5111,
   "schemaVersion": 1,
-  "venueCount": 83,
+  "venueCount": 85,
   "venues": [
     {
       "items": [
@@ -1851,6 +1851,518 @@
     {
       "items": [
         {
+          "category": "Sweets",
+          "description": "Almond flavored bread pudding topped with a white chocolate sauce and roasted slivered almonds",
+          "name": "White Chocolate Almond Bread Pudding*",
+          "price": "$7.00"
+        },
+        {
+          "category": "Sweets",
+          "description": null,
+          "name": "King Cake Bread Puding",
+          "price": "$7.50"
+        },
+        {
+          "category": "Soup",
+          "description": "Slow-braised beef chuck and tender carrots simmered in a rich guajillo\u2013lemongrass broth infused with bold birria spices, sambal heat, and aromatic cinnamon. Served over rice noodles and topped with fresh cilantro & onions.",
+          "name": "Bun Bo Kho Birria",
+          "price": "$18.00"
+        },
+        {
+          "category": "Starters",
+          "description": "(4)",
+          "name": "Crab Rangoon",
+          "price": "$6.00"
+        },
+        {
+          "category": "Starters",
+          "description": "Fried shrimp and pork eggrolls. (2 pc)",
+          "name": "Egg Rolls",
+          "price": "$6.00"
+        },
+        {
+          "category": "Starters",
+          "description": "Boiled shrimp. Includes cilantro, lettuce, cucumber, and vermicelli noodles. Wrapped in rice paper. (2)",
+          "name": "Shrimp Spring Roll",
+          "price": "$6.00"
+        },
+        {
+          "category": "Starters",
+          "description": "Fried tofu. Includes cilantro, cucumber, lettuce, and vermicelli. Wrapped in rice paper. (2)",
+          "name": "Tofu Spring Rolls",
+          "price": "$6.00"
+        },
+        {
+          "category": "Starters",
+          "description": "Grilled beef. Includes cilantro, cucumber, lettuce, and vermicelli. Wrapped in rice paper. (2)",
+          "name": "Beef Spring Rolls",
+          "price": "$7.00"
+        },
+        {
+          "category": "Starters",
+          "description": "Char-grilled lemongrass pork. Includes cilantro, lettuce, cucumber, and vermicelli. Wrapped in rice paper. (2)",
+          "name": "Grilled Pork Roll",
+          "price": "$7.00"
+        },
+        {
+          "category": "Starters",
+          "description": "Includes cilantro, cucumber, lettuce, and vermicelli. Wrapped in rice paper. (2)",
+          "name": "Veggie Roll",
+          "price": "$5.50"
+        },
+        {
+          "category": "Salad",
+          "description": "Char-grilled lemongrass pork. Served with pickled carrots, daikon, lettuce, tomatoes, cucumber. Topped with green onions and roasted peanuts, and a side of house sauce. **Contains shellfish**",
+          "name": "Grilled Pork Salad",
+          "price": "$13.00"
+        },
+        {
+          "category": "Salad",
+          "description": "Grilled lemongrass gulf shrimp. Served with pickled carrots, daikon, lettuce, tomatoes, cucumber. Topped with green onions and roasted peanuts, and a side of house sauce.",
+          "name": "Grilled Shrimp Salad",
+          "price": "$15.00"
+        },
+        {
+          "category": "Salad",
+          "description": null,
+          "name": "Bang Bang Shrimp Salad",
+          "price": "$13.00"
+        },
+        {
+          "category": "Salad",
+          "description": "Fried Tofu tossed in our house vegetarian lemongrass sauce. Served with picked carrots & daikon, cilantro, lettuce, tomatoes, cucumber. Topped with green onions, peanuts, and a side of house sauce",
+          "name": "Tofu Salad",
+          "price": "$12.00"
+        },
+        {
+          "category": "Salad",
+          "description": "Served with picked carrots & daikon, cilantro, lettuce, tomatoes, cucumber. Topped with green onions, peanuts, and a side of house sauce",
+          "name": "Steak & Egg Salad",
+          "price": "$16.00"
+        },
+        {
+          "category": "Salad",
+          "description": "Served with picked carrots & daikon, cilantro, lettuce, tomatoes, cucumber. Side of house sauce",
+          "name": "House Salad",
+          "price": null
+        },
+        {
+          "category": "Salad",
+          "description": null,
+          "name": "Grilled Chicken Salad",
+          "price": "$13.00"
+        },
+        {
+          "category": "Wings",
+          "description": "Served with house seasoned fries",
+          "name": "6 Wings",
+          "price": "$14.00"
+        },
+        {
+          "category": "Wings",
+          "description": "Served with house seasoned fries",
+          "name": "10 Wings",
+          "price": "$20.00"
+        },
+        {
+          "category": "Wings",
+          "description": "Served with house seasoned fries",
+          "name": "12 Wings",
+          "price": "$22.00"
+        },
+        {
+          "category": "Wings",
+          "description": null,
+          "name": "Tailgate 25 Wings",
+          "price": "$35.00"
+        },
+        {
+          "category": "Wings",
+          "description": null,
+          "name": "Tailgate 50 Wings",
+          "price": "$65.00"
+        },
+        {
+          "category": "Fries",
+          "description": null,
+          "name": "House Seasoned Fries",
+          "price": "$5.00"
+        },
+        {
+          "category": "Fries",
+          "description": "Panko fried chicken bites topped with a Japanese tonkatsu sauce, drizzle of kewpie mayo, furikake seasoning, green onions",
+          "name": "Chicken Katsu Fries",
+          "price": "$11.00"
+        },
+        {
+          "category": "Fries",
+          "description": "Ground beef topped with melted cheese & green onions",
+          "name": "Smashburger Fries",
+          "price": "$12.00"
+        },
+        {
+          "category": "Fries",
+          "description": "Fries topped with fried chicken skin, applewood smoked bacon, a drizzle of a ranch, and topped with a flamin' hot crackling crumble and green onions.",
+          "name": "Cajun Crack Fries",
+          "price": "$10.00"
+        },
+        {
+          "category": "Fries",
+          "description": "Thinly sliced marinated chuck steak with caramelized onions, sunny side up egg, butter and pork p\u00e2t\u00e9.",
+          "name": "Steak & Egg Fries",
+          "price": "$14.00"
+        },
+        {
+          "category": "Fries",
+          "description": "Fries topped with Korean Marinated beef with kimchi bits, sunny side up egg, kimchi mayo, cilantro, and green onions.",
+          "name": "K-Town Fries",
+          "price": "$14.00"
+        },
+        {
+          "category": "Rice and Noodles",
+          "description": "Choice of Jasmine Rice or Vermicelli Rice Noodles served with pickled carrots & daikon, cilantro, lettuce, tomatoes & cucumber. Topped with green onions, peanuts, with a side of house season **Contains shellfish**",
+          "name": "Grilled Pork (R/N)",
+          "price": "$13.00"
+        },
+        {
+          "category": "Rice and Noodles",
+          "description": "Choice of Jasmine Rice or Vermicelli Rice Noodles served with pickled carrots & daikon, cilantro, lettuce, tomatoes & cucumber. Topped with green onions, peanuts, with a side of house season",
+          "name": "Grilled Shrimp (R/N)",
+          "price": "$15.00"
+        },
+        {
+          "category": "Rice and Noodles",
+          "description": "Choice of Jasmine Rice or Vermicelli Rice Noodles served with pickled carrots & daikon, cilantro, lettuce, tomatoes & cucumber. Topped with green onions, peanuts, with a side of house season **Contains shellfish**",
+          "name": "Grilled Chicken (R/N)",
+          "price": "$13.00"
+        },
+        {
+          "category": "Rice and Noodles",
+          "description": "Choice of Jasmine Rice or Vermicelli Rice Noodles served with pickled carrots & daikon, cilantro, lettuce, tomatoes & cucumber. Topped with green onions, peanuts, with a side of house season",
+          "name": "Steak & Egg (R/N)",
+          "price": "$16.00"
+        },
+        {
+          "category": "Rice and Noodles",
+          "description": "Choice of Jasmine Rice or Vermicelli Rice Noodles served with pickled carrots & daikon, cilantro, lettuce, tomatoes & cucumber. Topped with green onions, peanuts, egg roll (fried shrimp and pork eggrolls) with a side of house season",
+          "name": "Egg Roll (R/N)",
+          "price": "$13.00"
+        },
+        {
+          "category": "Rice and Noodles",
+          "description": "Choice of Jasmine Rice or Vermicelli Rice Noodles served with pickled carrots & daikon, cilantro, lettuce, tomatoes & cucumber. Topped with green onions, peanuts, with a side of house sauce",
+          "name": "Tofu (R/N)",
+          "price": "$12.00"
+        },
+        {
+          "category": "Vietnam Banh Mi",
+          "description": "Chargrilled lemongrass pork **Contains shellfish**",
+          "name": "Grilled Pork BM",
+          "price": "$11.00"
+        },
+        {
+          "category": "Vietnam Banh Mi",
+          "description": "Lemongrass gulf shrimp",
+          "name": "Grilled Shrimp BM",
+          "price": "$13.00"
+        },
+        {
+          "category": "Vietnam Banh Mi",
+          "description": "Lemongrass chicken thigh **Contains shellfish**",
+          "name": "Grilled Chicken BM",
+          "price": "$11.00"
+        },
+        {
+          "category": "Vietnam Banh Mi",
+          "description": "Thinly sliced marinated chuck steak with caramelized onions, sunny side up egg & pork pate",
+          "name": "Steak & Egg BM",
+          "price": "$13.00"
+        },
+        {
+          "category": "Vietnam Banh Mi",
+          "description": "Fried tofu tossed in our house vegetarian lemongrass sauce",
+          "name": "Tofu BM",
+          "price": "$11.00"
+        },
+        {
+          "category": "Specialty Banh Mi",
+          "description": "slow-roasted pork ribs glaze in our house char siu sauce",
+          "name": "Char Siu Rib BM",
+          "price": "$14.00"
+        },
+        {
+          "category": "Specialty Banh Mi",
+          "description": "Fried Gulf shrimp tossed in a sweet Thai chili glaze",
+          "name": "Bang Bang Shp BM",
+          "price": "$14.00"
+        },
+        {
+          "category": "Specialty Banh Mi",
+          "description": "Pork belly braised in a Hoisin-Rosemary based sauce",
+          "name": "Pork Belly BM",
+          "price": "$13.00"
+        },
+        {
+          "category": "Specialty Banh Mi",
+          "description": "Korean marinated beef with kimchi bits",
+          "name": "Bulgogi BM",
+          "price": "$13.00"
+        },
+        {
+          "category": "Specialty Banh Mi",
+          "description": "Panko fried chicken breast topped with Tonkatsu sauce,Japanese kewpie mayo & Furikake seasoning",
+          "name": "Chicken Katsu BM",
+          "price": "$14.00"
+        },
+        {
+          "category": "Specialty Banh Mi",
+          "description": "Smoked brisket topped with a spicy Asian BBQ sauce",
+          "name": "Brisket BM",
+          "price": "$15.00"
+        },
+        {
+          "category": "Specialty Banh Mi",
+          "description": "Fried Gulf shrimp with a sweet heat honey sriracha sauce",
+          "name": "Honey Shrimp BM",
+          "price": "$14.00"
+        },
+        {
+          "category": "Specialty Banh Mi",
+          "description": "Fried chicken breast tossed in our korean dakgangjeong sauce",
+          "name": "Korean Fried Chicken BM",
+          "price": "$14.00"
+        },
+        {
+          "category": "Specialty Banh Mi",
+          "description": "Fried tofu tossed in our spicy, tangy korean dakgangjeong sauce",
+          "name": "KFC Tofu",
+          "price": "$12.00"
+        },
+        {
+          "category": "Banh Mi Smash Burgers",
+          "description": "Smash Angus beef, topped with Bang Bang sauce, melted American cheese, caramelized onions, pickled carrots & daikon.",
+          "name": "Bang Bang Smash Burger",
+          "price": "$8.99"
+        },
+        {
+          "category": "Banh Mi Smash Burgers",
+          "description": "Red bean & lentil patty, lettuce, pickles & fried tomato and kimchi mayo sauce",
+          "name": "Bayou Bean Burger",
+          "price": "$8.99"
+        },
+        {
+          "category": "Banh Mi Smash Burgers",
+          "description": "Smash Angus beef, topped with Korean BBQ sauce, melted American cheese, caramelized onions, applewood bacon.",
+          "name": "Korean BBQ Bacon Burger",
+          "price": "$9.99"
+        },
+        {
+          "category": "Banh Mi Smash Burgers",
+          "description": "Smash Angus beef, double American cheese, fried green tomato, pickles, caramelized onions & house burger sauce.",
+          "name": "Southern Green Tomato Cheeseburger",
+          "price": "$9.99"
+        },
+        {
+          "category": "Kids Menu",
+          "description": null,
+          "name": "Kids Shrimp w/ fries",
+          "price": "$6.00"
+        },
+        {
+          "category": "Kids Menu",
+          "description": null,
+          "name": "Kids Chicken w/ fries",
+          "price": "$6.00"
+        },
+        {
+          "category": "Kids Menu",
+          "description": null,
+          "name": "Kids Shrimp Rice",
+          "price": "$6.00"
+        },
+        {
+          "category": "Kids Menu",
+          "description": null,
+          "name": "Kids Chicken Rice",
+          "price": "$6.00"
+        },
+        {
+          "category": "Sauces",
+          "description": null,
+          "name": "Buffalo Sauce",
+          "price": "$0.50"
+        },
+        {
+          "category": "Sauces",
+          "description": null,
+          "name": "Honey Sriracha SAUCE",
+          "price": "$0.50"
+        },
+        {
+          "category": "Sauces",
+          "description": null,
+          "name": "Korean BBQ Sauce",
+          "price": "$0.50"
+        },
+        {
+          "category": "Sauces",
+          "description": null,
+          "name": "Ranch",
+          "price": "$0.50"
+        },
+        {
+          "category": "Sauces",
+          "description": null,
+          "name": "Peanut Sauce",
+          "price": "$0.50"
+        },
+        {
+          "category": "Sauces",
+          "description": null,
+          "name": "Sweet Chili",
+          "price": "$0.50"
+        },
+        {
+          "category": "Sauces",
+          "description": null,
+          "name": "Fish Sauce",
+          "price": "$0.50"
+        },
+        {
+          "category": "Sauces",
+          "description": null,
+          "name": "Oyster Rock Sauce",
+          "price": null
+        },
+        {
+          "category": "Sauces",
+          "description": null,
+          "name": "Spicy BBQ Sauce",
+          "price": "$0.50"
+        },
+        {
+          "category": "Sauces",
+          "description": null,
+          "name": "Bang Bang Sauce",
+          "price": "$0.50"
+        },
+        {
+          "category": "Sauces",
+          "description": null,
+          "name": "Tonkatsu Sauce",
+          "price": "$0.50"
+        },
+        {
+          "category": "Sauces",
+          "description": null,
+          "name": "Lemon Grass",
+          "price": "$0.50"
+        },
+        {
+          "category": "Sauces",
+          "description": null,
+          "name": "Kewpie Mayo",
+          "price": "$0.75"
+        },
+        {
+          "category": "Sauces",
+          "description": "Sauces",
+          "name": "Kimchi Mayo",
+          "price": "$0.50"
+        },
+        {
+          "category": "Sauces",
+          "description": null,
+          "name": "Kimchi Bits",
+          "price": "$1.00"
+        },
+        {
+          "category": "Sauces",
+          "description": null,
+          "name": "Mayo",
+          "price": "$0.50"
+        },
+        {
+          "category": "Sauces",
+          "description": null,
+          "name": "KFC Sauce",
+          "price": "$0.50"
+        },
+        {
+          "category": "Drinks",
+          "description": null,
+          "name": "Strawberry Dragonfruit Lemonade",
+          "price": "$6.00"
+        },
+        {
+          "category": "Drinks",
+          "description": null,
+          "name": "Fountain Drink",
+          "price": "$4.00"
+        },
+        {
+          "category": "Drinks",
+          "description": null,
+          "name": "Bottled Water",
+          "price": "$3.50"
+        },
+        {
+          "category": "Drinks",
+          "description": null,
+          "name": "Sweet Tea",
+          "price": "$4.00"
+        },
+        {
+          "category": "Drinks",
+          "description": null,
+          "name": "Unsweet Tea",
+          "price": "$4.00"
+        },
+        {
+          "category": "Drinks",
+          "description": null,
+          "name": "Peach Ramune",
+          "price": "$4.50"
+        },
+        {
+          "category": "Drinks",
+          "description": null,
+          "name": "Lychee Ramune",
+          "price": "$4.50"
+        },
+        {
+          "category": "Drinks",
+          "description": null,
+          "name": "Strawberry Ramune",
+          "price": "$4.50"
+        },
+        {
+          "category": "Drinks",
+          "description": null,
+          "name": "Thai Milk Tea",
+          "price": "$7.00"
+        },
+        {
+          "category": "Drinks",
+          "description": null,
+          "name": "Vietnamese Iced Coffee",
+          "price": "$7.00"
+        },
+        {
+          "category": "Drinks",
+          "description": "Topo Chico has always been known for the legend surrounding its origins. Whether you believe in the legend or not, you'll still be able to enjoy the crisp, no-calorie taste of Topo Chico.",
+          "name": "Topo Chico",
+          "price": "$4.00"
+        }
+      ],
+      "key": "banh mi boys",
+      "name": "Banh Mi Boys",
+      "sourceURL": "https://bmbsandwiches.com/menu/banh-mi-boys",
+      "verifiedAt": "2026-12-04T23:21:49+00:00"
+    },
+    {
+      "items": [
+        {
           "category": null,
           "description": "roasted tomato & jalape\u00f1o salsa",
           "name": "CHIPS + SALSA",
@@ -2119,6 +2631,26 @@
       "name": "Barracuda",
       "sourceURL": "https://www.eatbarracuda.com/menu/",
       "verifiedAt": "2026-11-12T16:14:52+00:00"
+    },
+    {
+      "items": [
+        {
+          "category": null,
+          "description": null,
+          "name": "Junior sandwich",
+          "price": "$9"
+        },
+        {
+          "category": "Sides",
+          "description": "Small",
+          "name": "Hand-cut fries",
+          "price": "$3.50"
+        }
+      ],
+      "key": "bonafried",
+      "name": "Bonafried",
+      "sourceURL": "https://bonafriedchicken.com/menu/",
+      "verifiedAt": "2026-12-04T23:21:50+00:00"
     },
     {
       "items": [
