@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-05T20:46:54+00:00",
-  "itemCount": 5111,
+  "generatedAt": "2026-12-06T03:33:32+00:00",
+  "itemCount": 5121,
   "schemaVersion": 1,
   "venueCount": 85,
   "venues": [
@@ -21756,195 +21756,213 @@
       "key": "redfish pizza",
       "name": "Redfish Pizza",
       "sourceURL": "https://www.redfishpizza.com/houma-menu",
-      "verifiedAt": "2026-10-23T01:10:42+00:00"
+      "verifiedAt": "2026-12-06T02:22:28+00:00"
     },
     {
       "items": [
         {
           "category": "Appetizers",
           "description": "Fresh mozzarella topped with a bright tomato and basil mix, served on seeded Italian toast",
-          "name": "TOMATO BASIL BRUSCHETTA",
+          "name": "Tomato Basil Bruschetta",
           "price": "10.00"
         },
         {
           "category": "Appetizers",
-          "description": "Served with focaccia crostini",
-          "name": "SOUP OF THE DAY",
+          "description": "Served with focaccia crostini. Monday - Thursday: Tomato Basil. Friday - Sunday: Seafood Chowder *contains crawfish",
+          "name": "Soup of the Day",
           "price": "7.00"
         },
         {
           "category": "Appetizers",
           "description": "Three house-made meatballs featuring classic ingredients - veal, pork & parmesan. Served in marinara & topped with ricotta & fresh basil.",
-          "name": "MEATBALLS AMORE",
+          "name": "Meatballs Amore",
           "price": "10.50"
         },
         {
           "category": "Appetizers",
           "description": "An Italian favorite - roasted eggplant topped with our house caper breadcrumb stuffing and shrimp, finished with spices, parmesan, and fresh parsley",
-          "name": "EGGPLANT OREGANATA",
+          "name": "Eggplant Oreganata",
           "price": "10.80"
         },
         {
           "category": "Appetizers",
           "description": "Six crispy baked wings tossed in your choice of specialty sauce, served with ranch or bleu cheese. Sauces: Nashville HOT or Sticky Wings",
-          "name": "CRISPY WINGS",
+          "name": "Crispy Wings",
           "price": "12.95"
         },
         {
           "category": "Appetizers",
           "description": "Fresh baked with butter, minced garlic, parmesan & parsley",
-          "name": "GARLIC KNOTS",
+          "name": "Garlic Knots",
           "price": "7.95"
         },
         {
           "category": "Appetizers",
-          "description": null,
-          "name": "GARLIC KNOTS - Add a side of marinara",
+          "description": "Add a side of marinara",
+          "name": "Side of Marinara",
           "price": "1.50"
         },
         {
           "category": "Appetizers",
           "description": "Gulf shrimp simmered in rich New Orleans BBQ shrimp sauce. Served with seeded Italian toast",
-          "name": "BBQ SHRIMP",
+          "name": "BBQ Shrimp",
           "price": "13.95"
         },
         {
           "category": "Appetizers",
           "description": "With focaccia crostini",
-          "name": "SPINACH & ARTICHOKE DIP",
+          "name": "Spinach & Artichoke Dip",
           "price": "11.95"
         },
         {
           "category": "Appetizers",
           "description": "A classic aperitivo of meats and cheeses, olives, roasted peppers, honey walnuts, and fruit chutney",
-          "name": "TAGLIERE MISTO \"MIXED BOARD\"",
+          "name": "Tagliere Misto \"Mixed Board\"",
           "price": "25.00"
         },
         {
           "category": "Appetizers",
           "description": "Savory melted brie wrapped in pastry dough, served with fruit chutney and sliced green apples",
-          "name": "BAKED BRIE CALZONE",
+          "name": "Baked Brie Calzone",
           "price": "11.00"
         },
         {
           "category": "Appetizers",
           "description": "Italian chickpea and white bean hummus with lemon, and garlic. Served with grilled pita",
-          "name": "TUSCAN HUMMUS",
+          "name": "Tuscan Hummus",
           "price": "9.50"
         },
         {
           "category": "Salads",
           "description": "Chopped romaine mixed with crispy bacon, crumbled gorgonzola, cherry tomatoes. Finished with boiled egg, avocado, and white wine vinaigrette",
-          "name": "CHOPPED BACON AND BLUE",
+          "name": "Chopped Bacon and Blue",
           "price": "14.25"
         },
         {
           "category": "Salads",
           "description": "Mixed greens, cherry tomatoes & gorgonzola with balsamic citrus vinaigrette",
-          "name": "GREEN SALAD (Small)",
+          "name": "Green Salad (Small)",
           "price": "6.95"
         },
         {
           "category": "Salads",
           "description": "Mixed greens, cherry tomatoes & gorgonzola with balsamic citrus vinaigrette",
-          "name": "GREEN SALAD (Large)",
+          "name": "Green Salad (Large)",
           "price": "11.95"
         },
         {
           "category": "Salads",
           "description": "With our famous house-made Caesar dressing, parmesan & romano cheeses & house-made croutons",
-          "name": "CAESAR (Small)",
+          "name": "Caesar (Small)",
           "price": "6.95"
         },
         {
           "category": "Salads",
           "description": "With our famous house-made Caesar dressing, parmesan & romano cheeses & house-made croutons",
-          "name": "CAESAR (Large)",
+          "name": "Caesar (Large)",
           "price": "11.95"
         },
         {
           "category": "Salads",
           "description": "Our classic Caesar topped with marinated chicken, avocado & cherry tomatoes",
-          "name": "ANCONA CAESAR",
+          "name": "Ancona Caesar",
           "price": "14.75"
         },
         {
           "category": "Salads",
           "description": "Mixed greens tossed with basil marinated tomatoes, pesto, Parmesan & Romano cheeses, marinated artichokes, sliced salami, and walnuts",
-          "name": "ITALIAN SALAMI SALAD",
+          "name": "Italian Salami Salad",
           "price": "14.50"
         },
         {
           "category": "Salads",
           "description": "Marinated chicken, mixed greens, green apples, cherry tomatoes, gorgonzola & roasted pecans with balsamic citrus vinaigrette",
-          "name": "CHICKEN SALAD",
+          "name": "Chicken Salad",
           "price": "14.75"
         },
         {
           "category": "Salads",
           "description": "Tender Boston lettuce with Roma tomatoes, cucumber, marinated artichokes, hearts of palm, toasted walnuts, and avocado, served with Honey Dijon dressing",
-          "name": "BOSTON SALAD",
+          "name": "Boston Salad",
           "price": "14.00"
         },
         {
           "category": "Sandwiches",
           "description": "Mortadella, capicola, and salami layered on a seeded Italian bread with provolone, tomato, chopped romaine, oil, vinegar & Calabrian chili aioli",
-          "name": "ITALIAN DELI",
+          "name": "Italian Deli",
           "price": "12.50"
         },
         {
           "category": "Sandwiches",
           "description": "Sliced turkey, melted provolone, avocado, Roma tomatoes, alfalfa sprouts & hot pepper relish on focaccia",
-          "name": "THE UPTOWNER",
+          "name": "The Uptowner",
           "price": "12.50"
         },
         {
           "category": "Sandwiches",
           "description": "The original Italian deli sandwich of New Orleans. Mortadella, hot capicola, salami, and provolone. Topped with olive salad",
-          "name": "MUFFALETTA",
+          "name": "Muffaletta",
           "price": "12.50"
         },
         {
           "category": "Sandwiches",
           "description": "Pistachio cream, pancetta, roasted eggplant, Roma tomatoes, walnuts, mixed greens & balsamic citrus vinaigrette on focaccia",
-          "name": "DREAM STATE",
+          "name": "Dream State",
           "price": "12.50"
         },
         {
           "category": "Sandwiches",
           "description": "Meatballs simmered in marinara, with melted provolone, served hot on a seeded Italian bread",
-          "name": "MEATBALL SANDWICH",
+          "name": "Meatball Sandwich",
           "price": "12.50"
         },
         {
           "category": "Sandwiches",
           "description": "Sliced chicken breast with mozzarella, on pita, dressed with roasted peppers, roasted garlic, and pesto",
-          "name": "CHICKEN PITA",
+          "name": "Chicken Pita",
           "price": "12.50"
         },
         {
           "category": "Sandwiches",
           "description": "Thin sliced mortadella with creamy pistachio-ricotta spread, tomato, provolone, and mixed greens on focaccia",
-          "name": "EMILA",
+          "name": "Emila",
           "price": "12.50"
         },
         {
           "category": "Sandwiches",
-          "description": "Pick 2 of the following: Soup of the Day, Small Green or Caesar Salad, 1/2 Any Sandwich, Slice of Pepperoni or Pepperoni/Sausage Detroit Style Pizza",
-          "name": "PERFECT PAIRINGS",
-          "price": "12.45"
+          "description": "Pick 2 of the following: Soup of the Day, Small Green or Caesar Salad, 1/2 Any Sandwich",
+          "name": "Perfect Pairings",
+          "price": "12.50"
         },
         {
           "category": "Baked Pasta",
           "description": "Baked tortellini & creamy house-made pesto",
-          "name": "PESTO TORTELLINI",
+          "name": "Pesto Tortellini",
           "price": "12.95"
         },
         {
           "category": "Baked Pasta",
           "description": "Baked rotini, shrimp, pancetta, spicy cream sauce & green onions",
-          "name": "SHRIMPLY IRRESISTIBLE",
+          "name": "Shrimply Irresistible",
           "price": "15.95"
+        },
+        {
+          "category": "Baked Pasta",
+          "description": "Rotini or Tortellini with a choice of Marinara, Alfredo, Butter or Creamy Pesto Sauce",
+          "name": "Customize Your Pasta",
+          "price": "12.95"
+        },
+        {
+          "category": "Baked Pasta",
+          "description": "Add meatballs or shrimp to your pasta",
+          "name": "Add Meatballs or Shrimp",
+          "price": "6.00"
+        },
+        {
+          "category": "Baked Pasta",
+          "description": "Add chicken to your pasta",
+          "name": "Add Chicken",
+          "price": "3.50"
         },
         {
           "category": "Detroit Style Pizza",
@@ -21961,158 +21979,200 @@
         {
           "category": "Hand-Tossed Specialty Pizzas",
           "description": "Marinara, mozzarella, pepperoni, Italian sausage, onions, mushrooms, green peppers, black olives",
-          "name": "CLASSIC COMBO (Small 10\")",
+          "name": "Classic Combo (Small 10\")",
           "price": "16.95"
         },
         {
           "category": "Hand-Tossed Specialty Pizzas",
           "description": "Marinara, mozzarella, pepperoni, Italian sausage, onions, mushrooms, green peppers, black olives",
-          "name": "CLASSIC COMBO (Large 14\")",
+          "name": "Classic Combo (Large 14\")",
           "price": "24.95"
         },
         {
           "category": "Hand-Tossed Specialty Pizzas",
           "description": "Garlic butter, mozzarella, marinated chicken, prosciutto, spinach, capers, squeeze of fresh lemon",
-          "name": "SALTIMBOCCA (Small 10\")",
+          "name": "Saltimbocca (Small 10\")",
           "price": "16.95"
         },
         {
           "category": "Hand-Tossed Specialty Pizzas",
           "description": "Garlic butter, mozzarella, marinated chicken, prosciutto, spinach, capers, squeeze of fresh lemon",
-          "name": "SALTIMBOCCA (Large 14\")",
+          "name": "Saltimbocca (Large 14\")",
           "price": "24.95"
         },
         {
           "category": "Hand-Tossed Specialty Pizzas",
-          "description": "Marinara, burrata cheese, fresh basil",
-          "name": "MARGHERITA (Small 10\")",
+          "description": "Marinara, freshwater mozzarella, fresh basil",
+          "name": "Margherita (Small 10\")",
           "price": "15.95"
         },
         {
           "category": "Hand-Tossed Specialty Pizzas",
-          "description": "Marinara, burrata cheese, fresh basil",
-          "name": "MARGHERITA (Large 14\")",
+          "description": "Marinara, freshwater mozzarella, fresh basil",
+          "name": "Margherita (Large 14\")",
           "price": "23.95"
         },
         {
           "category": "Hand-Tossed Specialty Pizzas",
           "description": "Garlic butter, mozzarella, spinach, marinated artichokes, Roma tomatoes, feta",
-          "name": "FRESCONON (Small 10\")",
+          "name": "Fresconon (Small 10\")",
           "price": "14.95"
         },
         {
           "category": "Hand-Tossed Specialty Pizzas",
           "description": "Garlic butter, mozzarella, spinach, marinated artichokes, Roma tomatoes, feta",
-          "name": "FRESCONON (Large 14\")",
+          "name": "Fresconon (Large 14\")",
           "price": "22.95"
         },
         {
           "category": "Hand-Tossed Specialty Pizzas",
           "description": "Marinara, mozzarella, pepperoni, pancetta, hot capicola, mushrooms, onions, capers",
-          "name": "TONY'S PICK (Small 10\")",
+          "name": "Tony's Pick (Small 10\")",
           "price": "16.95"
         },
         {
           "category": "Hand-Tossed Specialty Pizzas",
           "description": "Marinara, mozzarella, pepperoni, pancetta, hot capicola, mushrooms, onions, capers",
-          "name": "TONY'S PICK (Large 14\")",
+          "name": "Tony's Pick (Large 14\")",
           "price": "24.95"
         },
         {
           "category": "Hand-Tossed Specialty Pizzas",
           "description": "Marinara, mozzarella, house-made bacon jam & crumbled house-made meatballs, topped with whipped ricotta.",
-          "name": "BIG JAMBRONI (Small 10\")",
+          "name": "Big Jambroni (Small 10\")",
           "price": "16.95"
         },
         {
           "category": "Hand-Tossed Specialty Pizzas",
           "description": "Marinara, mozzarella, house-made bacon jam & crumbled house-made meatballs, topped with whipped ricotta.",
-          "name": "BIG JAMBRONI (Large 14\")",
+          "name": "Big Jambroni (Large 14\")",
           "price": "24.95"
         },
         {
           "category": "Hand-Tossed Specialty Pizzas",
-          "description": "Marinara, mozzarella, gorgonzola, fontina, parmesan, green onions",
-          "name": "QUATTRO (Small 10\")",
+          "description": "Four cheeses: mozzarella, provolone, Parmesan, gorgonzola and green onions",
+          "name": "Quattro (Small 10\")",
           "price": "14.95"
         },
         {
           "category": "Hand-Tossed Specialty Pizzas",
-          "description": "Marinara, mozzarella, gorgonzola, fontina, parmesan, green onions",
-          "name": "QUATTRO (Large 14\")",
+          "description": "Four cheeses: mozzarella, provolone, Parmesan, gorgonzola and green onions",
+          "name": "Quattro (Large 14\")",
           "price": "22.95"
         },
         {
           "category": "Hand-Tossed Specialty Pizzas",
-          "description": "Mozzarella, red onion, roasted peppers, kalamata olives, and feta. Finished with pesto",
-          "name": "THE PESTO (Small 10\")",
+          "description": "Mozzarella, red onion, roasted peppers, Kalamata olives, and feta. Finished with pesto",
+          "name": "The Pesto (Small 10\")",
           "price": "14.50"
         },
         {
           "category": "Hand-Tossed Specialty Pizzas",
-          "description": "Mozzarella, red onion, roasted peppers, kalamata olives, and feta. Finished with pesto",
-          "name": "THE PESTO (Large 14\")",
+          "description": "Mozzarella, red onion, roasted peppers, Kalamata olives, and feta. Finished with pesto",
+          "name": "The Pesto (Large 14\")",
           "price": "23.75"
         },
         {
           "category": "Hand-Tossed Specialty Pizzas",
           "description": "12\" Connecticut style pizza - no mozzarella, let the red sauce take center stage, creating a sweet and spicy pie, topped with whipped ricotta, hot honey, and basil",
-          "name": "RED TOP",
+          "name": "Red Top",
           "price": "16.95"
         },
         {
           "category": "Hand-Tossed Specialty Pizzas",
           "description": "Bold flavors - smoked marinara, mozzarella, marinated chicken, pancetta, bbq red onions, sprinkled with green onions and Parmesan and Romano cheese",
-          "name": "SMOKIN' CHICK'N (Small 10\")",
+          "name": "Smokin' Chick'n (Small 10\")",
           "price": "14.50"
         },
         {
           "category": "Hand-Tossed Specialty Pizzas",
           "description": "Bold flavors - smoked marinara, mozzarella, marinated chicken, pancetta, bbq red onions, sprinkled with green onions and Parmesan and Romano cheese",
-          "name": "SMOKIN' CHICK'N (Large 14\")",
+          "name": "Smokin' Chick'n (Large 14\")",
           "price": "23.75"
+        },
+        {
+          "category": "Hand-Tossed Specialty Pizzas",
+          "description": "Extra pepperoni, marinara, mozzarella and a drizzle of hot honey",
+          "name": "The Honey Bear (Small 10\")",
+          "price": "14.50"
+        },
+        {
+          "category": "Hand-Tossed Specialty Pizzas",
+          "description": "Extra pepperoni, marinara, mozzarella and a drizzle of hot honey",
+          "name": "The Honey Bear (Large 14\")",
+          "price": "24.95"
+        },
+        {
+          "category": "Hand-Tossed Specialty Pizzas",
+          "description": "Pepperoni, capicola, Italian Sausage, meatballs, mozzarella and marinara",
+          "name": "Basta Cosi (Small 10\")",
+          "price": "16.95"
+        },
+        {
+          "category": "Hand-Tossed Specialty Pizzas",
+          "description": "Pepperoni, capicola, Italian Sausage, meatballs, mozzarella and marinara",
+          "name": "Basta Cosi (Large 14\")",
+          "price": "24.95"
+        },
+        {
+          "category": "Hand-Tossed Specialty Pizzas",
+          "description": "12\" 6 slices (+$6.50 to a small)",
+          "name": "Cauliflower Crust Upgrade",
+          "price": "6.50"
         },
         {
           "category": "Custom",
           "description": "Marinara, mozzarella & ricotta",
-          "name": "CHEESE CALZONE",
+          "name": "Cheese Calzone",
           "price": "11.00"
         },
         {
           "category": "Custom",
           "description": "Marinara & mozzarella",
-          "name": "CHEESE PIZZA (Small 10\")",
+          "name": "Cheese Pizza (Small 10\")",
           "price": "11.00"
         },
         {
           "category": "Custom",
           "description": "Marinara & mozzarella",
-          "name": "CHEESE PIZZA (Large 14\")",
+          "name": "Cheese Pizza (Large 14\")",
           "price": "16.50"
+        },
+        {
+          "category": "Calzones",
+          "description": "Mozzarella, ricotta, green peppers, white onions, Italian sausage, and a scoop of marinara",
+          "name": "Sergio's",
+          "price": "15.00"
+        },
+        {
+          "category": "Calzones",
+          "description": "Ricotta, mozzarella, Calabrian sausage, onions, and bell peppers. Finished with chili oil, hot honey, and a scoop of marinara",
+          "name": "Calabrese",
+          "price": "16.00"
         },
         {
           "category": "Kids Menu",
           "description": "Rotini noodles in creamy Alfredo sauce",
-          "name": "ALFREDO ROTINI",
+          "name": "Alfredo Rotini",
           "price": "7.50"
         },
         {
           "category": "Kids Menu",
           "description": "House-made meatballs topped with marinara and mozzarella, served with focaccia crostini",
-          "name": "MEATBALLS Y'ALL",
+          "name": "Meatballs Y'all",
           "price": "9.95"
         },
         {
           "category": "Kids Menu",
           "description": "We provide the fresh dough, marinara & mozzarella. Build your pizza the way you like it.",
-          "name": "MAKE-YOUR-OWN PIZZA",
+          "name": "Make-Your-Own Pizza",
           "price": "11.25"
         }
       ],
       "key": "reginellis",
       "name": "Reginelli's",
       "sourceURL": "https://www.reginellis.com/menus/",
-      "verifiedAt": "2026-10-23T01:10:53+00:00"
+      "verifiedAt": "2026-12-06T02:22:37+00:00"
     },
     {
       "items": [
@@ -22540,7 +22600,7 @@
       "key": "remoulade",
       "name": "Remoulade",
       "sourceURL": "http://www.remoulade.com/lunch-and-dinner-menu/",
-      "verifiedAt": "2026-10-23T16:29:58+00:00"
+      "verifiedAt": "2026-12-06T02:22:37+00:00"
     },
     {
       "items": [
