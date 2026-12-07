@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-07T00:43:06+00:00",
-  "itemCount": 5121,
+  "generatedAt": "2026-12-07T13:33:17+00:00",
+  "itemCount": 5150,
   "schemaVersion": 1,
   "venueCount": 85,
   "venues": [
@@ -22889,7 +22889,139 @@
     {
       "items": [
         {
-          "category": null,
+          "category": "R\u00e9veillon Dinner",
+          "description": "A four-course R\u00e9veillon dinner, served throughout December",
+          "name": "R\u00e9veillon dinner",
+          "price": "$65 per person"
+        },
+        {
+          "category": "R\u00e9veillon Dinner",
+          "description": "Add-on wine flight for the R\u00e9veillon dinner",
+          "name": "10th Anniversary Wine Flight",
+          "price": "$20.16"
+        },
+        {
+          "category": "R\u00e9veillon Dinner - First Course",
+          "description": "First course; optional pairing: Mumm California Brut",
+          "name": "Crispy Duck Confit & Fontina Arancini",
+          "price": null
+        },
+        {
+          "category": "R\u00e9veillon Dinner - First Course",
+          "description": "Diced tuna, minced jalape\u00f1o, and red onion in a gem lettuce leaf, topped with butter-toasted breadcrumbs and Crystal vinaigrette.",
+          "name": "Creole Tuna Crudo",
+          "price": null
+        },
+        {
+          "category": "R\u00e9veillon Dinner - Second Course",
+          "description": "Baby arugula, shaved fennel, and satsuma supremes tossed with Gorgonzola dolce, candied pecans, and a pomegranate-Prosecco vinaigrette. Optional pairing: Big Salt White Blend",
+          "name": "Winter Satsuma & Shaved Fennel Salad",
+          "price": null
+        },
+        {
+          "category": "R\u00e9veillon Dinner - Second Course",
+          "description": "Second course; optional pairing: Big Salt White Blend",
+          "name": "Crawfish Bisque",
+          "price": null
+        },
+        {
+          "category": "R\u00e9veillon Dinner - Third Course",
+          "description": "Served with saffron and mushroom orzo, blistered cherry tomatoes, and lemon beurre blanc. Optional pairing: Neyers 304 Chardonnay",
+          "name": "Grilled Gulf Redfish",
+          "price": null
+        },
+        {
+          "category": "R\u00e9veillon Dinner - Third Course",
+          "description": "Radiatore tossed in a buttery white wine sauce with spinach, onion, and garlic, topped with homemade Riccobono breadcrumbs.",
+          "name": "Oysters Rockefeller Radiatore Pasta",
+          "price": null
+        },
+        {
+          "category": "R\u00e9veillon Dinner - Third Course",
+          "description": "Served over angel hair pasta with a lemon, white wine, and caper sauce.",
+          "name": "Veal Piccata",
+          "price": null
+        },
+        {
+          "category": "R\u00e9veillon Dinner - Fourth Course",
+          "description": "Fourth course; optional pairing: Coretto Moscato",
+          "name": "Tiramisu",
+          "price": null
+        },
+        {
+          "category": "R\u00e9veillon Dinner - Fourth Course",
+          "description": "Fourth course; optional pairing: Coretto Moscato",
+          "name": "Bourbon Pecan Cheesecake",
+          "price": null
+        },
+        {
+          "category": "Small Plates",
+          "description": "classic sicilian eggplant spread with tender, sweet eggplant, tomatoes, olives, capers, celery, ciabatta crostini",
+          "name": "caponata",
+          "price": "$11"
+        },
+        {
+          "category": "Small Plates",
+          "description": "stem-on artichoke hearts, lemon, olive oil, oregano, parsley, garlic",
+          "name": "grilled artichokes salmariglio",
+          "price": "$12"
+        },
+        {
+          "category": "Small Plates",
+          "description": "herbed cream cheese, roasted roma tomatoes, housemade pickled vegetables, apricot jam, pickled mustard seeds, sesame crackers",
+          "name": "citrus-cured smoked salmon antipasto",
+          "price": "$17"
+        },
+        {
+          "category": "Small Plates",
+          "description": "mozzarella, feta, ciabatta crostini",
+          "name": "spinach and artichoke dip",
+          "price": "$14"
+        },
+        {
+          "category": "Small Plates",
+          "description": "lemon aioli",
+          "name": "herb truffle fries",
+          "price": "$9"
+        },
+        {
+          "category": "Small Plates",
+          "description": "citrus cream sauce, applewood smoked bacon",
+          "name": "bacon brussels sprouts",
+          "price": "$10"
+        },
+        {
+          "category": "Small Plates",
+          "description": null,
+          "name": "sweet chili fried calamari",
+          "price": "$16"
+        },
+        {
+          "category": "Small Plates",
+          "description": "crispy fried gulf shrimp, sweet chili sauce",
+          "name": "bang bang shrimp",
+          "price": "$13"
+        },
+        {
+          "category": "Salads",
+          "description": "romaine, housemade croutons, shaved parmesan \u2014 add chicken or shrimp +7",
+          "name": "caesar (small)",
+          "price": "$12"
+        },
+        {
+          "category": "Salads",
+          "description": "romaine, housemade croutons, shaved parmesan \u2014 add chicken or shrimp +7",
+          "name": "caesar (large)",
+          "price": "$14"
+        },
+        {
+          "category": "Salads",
+          "description": "bacon, blue cheese, dried cranberries, candied pecans, red onion, raspberry vinaigrette",
+          "name": "grilled shrimp spinach",
+          "price": "$18"
+        },
+        {
+          "category": "Salads",
           "description": null,
           "name": "mixed greens house salad",
           "price": "$10"
@@ -23004,7 +23136,7 @@
         },
         {
           "category": "Weekend Brunch - Benedicts",
-          "description": "canadian bacon",
+          "description": "2 poached eggs & hollandaise on an english muffin with potatoes or grits \u00b7 sub: fruit cup +3; canadian bacon",
           "name": "traditional benedict",
           "price": "$15"
         },
@@ -23034,7 +23166,7 @@
         },
         {
           "category": "Weekend Brunch - Omelettes",
-          "description": "saut\u00e9ed crawfish, mushrooms, green onions",
+          "description": "saut\u00e9ed crawfish, mushrooms, green onions; served with potatoes or grits & toast or a biscuit",
           "name": "crawfish saut\u00e9 omelette",
           "price": "$18"
         },
@@ -23207,9 +23339,9 @@
           "price": "$4"
         },
         {
-          "category": "STEAK NIGHT",
-          "description": "8oz filet mignon cooked to your liking; house salad with choice of balsamic vinaigrette, ranch, or sesame ginger vinaigrette \u2014 sub for side caesar +4; west end mashed potatoes with bacon, sour cream, green onion",
-          "name": "STEAK NIGHT",
+          "category": "Steak Night",
+          "description": "8oz filet mignon cooked to your liking; house salad with choice of balsamic vinaigrette, ranch, or sesame ginger vinaigrette \u2014 sub for side caesar +4; west end mashed potatoes with bacon, sour cream, green onion. Will resume in January, 3pm\u20139pm",
+          "name": "Steak Night",
           "price": "$38 per person"
         },
         {
@@ -23229,12 +23361,54 @@
           "description": "citron vodka \u00b7 triple sec \u00b7 lime \u00b7 white cranberry",
           "name": "white cosmo",
           "price": "$8"
+        },
+        {
+          "category": "Happy Hour - Cocktails",
+          "description": "tequila \u00b7 pineapple \u00b7 cilantro \u00b7 lime",
+          "name": "pineapple cilantro margarita",
+          "price": "$8"
+        },
+        {
+          "category": "Happy Hour - Cocktails",
+          "description": "vodka \u00b7 blueberry \u00b7 lemon",
+          "name": "blueberry lemon drop",
+          "price": "$8"
+        },
+        {
+          "category": "Happy Hour - Cocktails",
+          "description": "gin or vodka",
+          "name": "martini",
+          "price": "$8"
+        },
+        {
+          "category": "Happy Hour - Cocktails",
+          "description": "bourbon \u00b7 bitters \u00b7 luxardo cherries",
+          "name": "old fashioned",
+          "price": "$8"
+        },
+        {
+          "category": "Happy Hour - Cocktails",
+          "description": "cabernet sauvignon \u00b7 pinot noir \u00b7 chardonnay \u00b7 pinot grigio \u00b7 sparkling",
+          "name": "house wine",
+          "price": "$7"
+        },
+        {
+          "category": "Happy Hour - Cocktails",
+          "description": null,
+          "name": "seasonal frozen",
+          "price": "$10"
+        },
+        {
+          "category": "Happy Hour - Small Plates",
+          "description": "remoulade",
+          "name": "onion rings",
+          "price": "$8"
         }
       ],
       "key": "sala nola",
       "name": "Sala Nola",
       "sourceURL": "https://salanola.com/menu",
-      "verifiedAt": "2026-10-24T18:30:53+00:00"
+      "verifiedAt": "2026-12-07T13:32:53+00:00"
     },
     {
       "items": [
