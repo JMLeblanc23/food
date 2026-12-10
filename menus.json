@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-09T20:08:56+00:00",
-  "itemCount": 5150,
+  "generatedAt": "2026-12-10T13:42:34+00:00",
+  "itemCount": 5145,
   "schemaVersion": 1,
   "venueCount": 85,
   "venues": [
@@ -23536,7 +23536,7 @@
       "key": "southerns",
       "name": "Southerns",
       "sourceURL": "https://southernsfood.com/food-menu",
-      "verifiedAt": "2026-10-26T12:09:08+00:00"
+      "verifiedAt": "2026-12-10T13:41:56+00:00"
     },
     {
       "items": [
@@ -23719,42 +23719,12 @@
           "description": null,
           "name": "Braised Cabbage",
           "price": null
-        },
-        {
-          "category": "Sides",
-          "description": null,
-          "name": "Rice & Peas",
-          "price": null
-        },
-        {
-          "category": "Sides",
-          "description": null,
-          "name": "Steamed White Rice",
-          "price": null
-        },
-        {
-          "category": "Dessert",
-          "description": null,
-          "name": "Rum Cake",
-          "price": null
-        },
-        {
-          "category": "House Sauces",
-          "description": null,
-          "name": "Rude girl Sauce - Jerk BBQ",
-          "price": "$2"
-        },
-        {
-          "category": "House Sauces",
-          "description": null,
-          "name": "Rude boy Sauce - Pepper sauce",
-          "price": "$2"
         }
       ],
       "key": "spicy mango",
       "name": "Spicy Mango",
       "sourceURL": "https://www.spicymangonola.com/menu",
-      "verifiedAt": "2026-10-26T15:10:15+00:00"
+      "verifiedAt": "2026-12-10T13:41:59+00:00"
     },
     {
       "items": [
