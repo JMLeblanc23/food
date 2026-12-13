@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-13T13:06:58+00:00",
-  "itemCount": 5145,
+  "generatedAt": "2026-12-13T16:09:04+00:00",
+  "itemCount": 5177,
   "schemaVersion": 1,
-  "venueCount": 85,
+  "venueCount": 86,
   "venues": [
     {
       "items": [
@@ -26665,6 +26665,206 @@
       "name": "The Blue Crab",
       "sourceURL": "https://thebluecrabnola.com/new-orleans-the-blue-crab-restaurant-and-oyster-bar-food-menu",
       "verifiedAt": "2026-11-01T16:15:45+00:00"
+    },
+    {
+      "items": [
+        {
+          "category": null,
+          "description": "Raw fish | Citrus| Oil",
+          "name": "Daily Crudo",
+          "price": "$15.00"
+        },
+        {
+          "category": null,
+          "description": "Grilled Shrimp | White Anchovy | Focaccia",
+          "name": "Shrimp Bagna Cauda",
+          "price": "$16.00"
+        },
+        {
+          "category": null,
+          "description": "Arugula | Bing Bread | Prosciutto Butter",
+          "name": "Burrata",
+          "price": "$17.00"
+        },
+        {
+          "category": null,
+          "description": "Spinach | Pancetta | Tomato Hollandaise",
+          "name": "Crispy Oysters",
+          "price": "$20.00"
+        },
+        {
+          "category": null,
+          "description": "Prime Steak | Soy Cured Egg Yolk | Wonton",
+          "name": "Steak Tartare",
+          "price": "$18.00"
+        },
+        {
+          "category": null,
+          "description": "Bone Marrow | Escargot | Focaccia",
+          "name": "Roasted Bone Marrow",
+          "price": "$26.00"
+        },
+        {
+          "category": null,
+          "description": "Harissa Yogurt | Pistachio Crust | Feta Salad",
+          "name": "Lamb Lollipops",
+          "price": "$23.00"
+        },
+        {
+          "category": null,
+          "description": "Carmelized Onions | Gruyere | Warm Hug",
+          "name": "French Onion Soup",
+          "price": "$15.00"
+        },
+        {
+          "category": null,
+          "description": "Rosemary Garlic Aioli | Pickled Radish",
+          "name": "Crispy Oyster Mushrooms",
+          "price": "$13.00"
+        },
+        {
+          "category": "Greens & Such",
+          "description": "Valdeon Blue Cheese | Walnuts | Red Goddess",
+          "name": "Apple & Endive",
+          "price": "$15.00"
+        },
+        {
+          "category": "Greens & Such",
+          "description": "Bacon | Feta | Louis Dressing",
+          "name": "Grilled Romaine",
+          "price": "$15.00"
+        },
+        {
+          "category": "Standards",
+          "description": "Double Patty | American Cheese | Dijonaise",
+          "name": "Husky Burger",
+          "price": "$20.00"
+        },
+        {
+          "category": "Standards",
+          "description": "Caper Bordelaise | Whipped Potatoes",
+          "name": "Tomahawk Pork Panee",
+          "price": "$36.00"
+        },
+        {
+          "category": "Standards",
+          "description": "Chef\u2019s Daily Preparation | MKT",
+          "name": "Market Fish",
+          "price": null
+        },
+        {
+          "category": "Standards",
+          "description": "Herb Glace De Poulet | Whipped Potatoes",
+          "name": "Roasted Half Chicken",
+          "price": "$32.00"
+        },
+        {
+          "category": "Standards",
+          "description": "Sweet Potato Risotto | Sherry Gastrique",
+          "name": "Bison Short Rib",
+          "price": "$34.00"
+        },
+        {
+          "category": "Pastas",
+          "description": "Creamy Vodka Sauce | Parmesan",
+          "name": "Rigatoni a La Vodka",
+          "price": "$19.00"
+        },
+        {
+          "category": "Pastas",
+          "description": "Braised Pork Cheek | Mushrooms | Bolognese",
+          "name": "Pork Cheek Cannelloni",
+          "price": "$24.00"
+        },
+        {
+          "category": "Pastas",
+          "description": "Mulfade | Zucchini| Jalape\u00f1o Cream",
+          "name": "Mufalde Shrimp",
+          "price": "$26.00"
+        },
+        {
+          "category": "What You Really Want",
+          "description": "We Call This the Winnie",
+          "name": "5oz Petite Filet",
+          "price": "$32.00"
+        },
+        {
+          "category": "What You Really Want",
+          "description": "Certified Angus Choice",
+          "name": "8oz Filet Mignon",
+          "price": "$44.00"
+        },
+        {
+          "category": "What You Really Want",
+          "description": "USDA Prime",
+          "name": "12oz NY Strip",
+          "price": "$44.00"
+        },
+        {
+          "category": "What You Really Want",
+          "description": "USDA Prime",
+          "name": "14oz Ribeye",
+          "price": "$48.00"
+        },
+        {
+          "category": "What You Really Want",
+          "description": "Teres Major | Demi | Asparagus",
+          "name": "Beef Wellington",
+          "price": "$40.00"
+        },
+        {
+          "category": "They Make The Meal",
+          "description": "Hollandaise | Bordelaise | Red Wine Demi Glaze| Au Poivre",
+          "name": "Sauces",
+          "price": "$4.00"
+        },
+        {
+          "category": "They Make The Meal",
+          "description": null,
+          "name": "Whipped Potatoes",
+          "price": "$9.00"
+        },
+        {
+          "category": "They Make The Meal",
+          "description": "Grilled Spears | Bagna Cauda",
+          "name": "Asparagus",
+          "price": "$11.00"
+        },
+        {
+          "category": "They Make The Meal",
+          "description": null,
+          "name": "Cream Spinach",
+          "price": "$9.00"
+        },
+        {
+          "category": "They Make The Meal",
+          "description": null,
+          "name": "Sauteed Spinach",
+          "price": "$9.00"
+        },
+        {
+          "category": "They Make The Meal",
+          "description": "Harissa Yogurt | Cashews | Honey",
+          "name": "Roasted Carrots",
+          "price": "$11.00"
+        },
+        {
+          "category": "They Make The Meal",
+          "description": null,
+          "name": "Mac & Cheese",
+          "price": "$10.00"
+        },
+        {
+          "category": "They Make The Meal",
+          "description": "Truffle Butter| Au Poivre Sauce",
+          "name": "Portabella Mushroom",
+          "price": "$11.00"
+        }
+      ],
+      "key": "the husky",
+      "name": "The Husky",
+      "sourceURL": "https://thehuskynola.com/new-orleans-the-husky-food-menu",
+      "verifiedAt": "2026-12-13T16:08:26+00:00"
     },
     {
       "items": [
