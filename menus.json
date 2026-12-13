@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-13T16:09:04+00:00",
-  "itemCount": 5177,
+  "generatedAt": "2026-12-13T19:34:35+00:00",
+  "itemCount": 5192,
   "schemaVersion": 1,
   "venueCount": 86,
   "venues": [
@@ -24818,20 +24818,8 @@
         },
         {
           "category": "Starters",
-          "description": "caper berries, torn basil, redfish tonnato",
-          "name": "Tomato Carpaccio",
-          "price": "$19"
-        },
-        {
-          "category": "Starters",
-          "description": "a classic pairing of French fries and a cold bottle of bubbles",
+          "description": "a classic pairing of French fries and a cold bottle of bubbles; Canard-Duch\u00eane Cuv\u00e9e L\u00e9onie, chardonnay, pinot noir, pinot meunier | champagne, fr mv",
           "name": "Champagne & Fries",
-          "price": "$100"
-        },
-        {
-          "category": "Starters",
-          "description": "chardonnay, pinot noir, pinot meunier | champagne, fr mv",
-          "name": "Canard-Duchene Cuv\u00e9e Leonie",
           "price": "$100"
         },
         {
@@ -24842,15 +24830,33 @@
         },
         {
           "category": "Salads",
-          "description": "strawberry, celery, dried cranberries, pickled onions, sunflower seeds, strawberry vinaigrette",
+          "description": "apple, celery, dried cranberries, pickled onions, sunflower seeds, apple vinaigrette",
           "name": "Sylvain Market Salad",
           "price": "$14"
         },
         {
           "category": "Salads",
-          "description": "lime, peanut, cilantro, jalapeno",
-          "name": "Green Cabbage Salad",
+          "description": "mustard vinaigrette, dried cranberries, pecans, grana padano",
+          "name": "Shaved Brussel Sprout Salad",
           "price": "$15"
+        },
+        {
+          "category": "Salads",
+          "description": null,
+          "name": "Add Fried Chicken",
+          "price": "$9"
+        },
+        {
+          "category": "Salads",
+          "description": null,
+          "name": "Add Mushroom Conserva",
+          "price": "$8"
+        },
+        {
+          "category": "Salads",
+          "description": null,
+          "name": "Add Poached Shrimp",
+          "price": "$8"
         },
         {
           "category": "Entr\u00e9es",
@@ -24866,7 +24872,19 @@
         },
         {
           "category": "Entr\u00e9es",
-          "description": "Pearl onion, root vegetables, sherry mustard vinaigrette, beet and horseradish puree",
+          "description": null,
+          "name": "Add Bacon",
+          "price": "$4"
+        },
+        {
+          "category": "Entr\u00e9es",
+          "description": null,
+          "name": "Add Fried Egg",
+          "price": "$3"
+        },
+        {
+          "category": "Entr\u00e9es",
+          "description": "pearl onion, roasted squash, sherry mustard vinaigrette, horseradish beet puree, bordelaise",
           "name": "Slow Cooked Short Rib",
           "price": "$37"
         },
@@ -24878,7 +24896,7 @@
         },
         {
           "category": "Entr\u00e9es",
-          "description": "maque choux, white remoulade, trout roe",
+          "description": "corn maque choux, white remoulade, smoked trout roe",
           "name": "Blackened Redfish",
           "price": "MKT"
         },
@@ -24896,8 +24914,14 @@
         },
         {
           "category": "Dessert",
-          "description": "dark chocolate, orange, hazelnut, graham cracker, Nutella whip cream",
-          "name": "Nutella Chocolate Tart",
+          "description": "pumpkin custard, pecan crust, house whipped cream",
+          "name": "Pumpkin Pie",
+          "price": "12"
+        },
+        {
+          "category": "Dessert",
+          "description": "nutella whip cream, toasted milk and hazelnut crumb",
+          "name": "Nutella Chocolate Pie",
           "price": "$11"
         },
         {
@@ -25322,15 +25346,33 @@
         },
         {
           "category": "Brunch Cocktails",
-          "description": "chardonnay, pinot noir, pinot meunier | champagne, fr mv",
-          "name": "Canard-Duchene Cuvee Leonie Brut",
-          "price": "$100"
-        },
-        {
-          "category": "Brunch Cocktails",
           "description": "six pack of miller high life ponies and fries",
           "name": "Champagne and Fries Redux",
           "price": "$30"
+        },
+        {
+          "category": "Brunch Starters",
+          "description": "lime, peanut, cilantro, jalapeno",
+          "name": "Green Cabbage Salad",
+          "price": "$15"
+        },
+        {
+          "category": "Brunch Add-Ons",
+          "description": null,
+          "name": "Fried Chicken",
+          "price": "$9"
+        },
+        {
+          "category": "Brunch Add-Ons",
+          "description": null,
+          "name": "Mushroom Conserva",
+          "price": "$8"
+        },
+        {
+          "category": "Brunch Add-Ons",
+          "description": null,
+          "name": "Poached Shrimp",
+          "price": "$8"
         },
         {
           "category": "Brunch Entr\u00e9e",
@@ -25381,16 +25423,40 @@
           "price": "5"
         },
         {
-          "category": "Brunch Dessert",
-          "description": "dark chocolate, orange, hazelnut, graham cracker, Nutella whip cream",
-          "name": "Nutella Chocolate Pie",
-          "price": "$11"
+          "category": "Tasting Menu - First Course",
+          "description": "smoked redfish, remoulade",
+          "name": "Redfish Croquettes",
+          "price": null
+        },
+        {
+          "category": "Tasting Menu - Second Course",
+          "description": "chicken, shrimp, smoked andouille trinity, rice",
+          "name": "Gumbo",
+          "price": null
+        },
+        {
+          "category": "Tasting Menu - Second Course",
+          "description": "mustard vinaigrette, dried cranberries, pecans, grana padano",
+          "name": "Shaved Brussels",
+          "price": null
+        },
+        {
+          "category": "Tasting Menu - Third Course",
+          "description": "pearl onion, roasted squash, sherry mustard vinaigrette, horseradish beet puree, bordelaise",
+          "name": "Slow Cooked Shortrib",
+          "price": null
+        },
+        {
+          "category": "Tasting Menu - Fourth Course",
+          "description": "chocolate custard, house whipped cream",
+          "name": "Pots de Creme",
+          "price": null
         }
       ],
       "key": "sylvain",
       "name": "Sylvain",
       "sourceURL": "https://www.sylvainnola.com/menu",
-      "verifiedAt": "2026-10-27T18:41:41+00:00"
+      "verifiedAt": "2026-12-13T19:34:01+00:00"
     },
     {
       "items": [
@@ -25462,19 +25528,19 @@
         },
         {
           "category": "SOUPS & SALADS",
-          "description": "add-on",
+          "description": null,
           "name": "MAISON SALAD - Grilled Gulf Shrimp",
           "price": "$10"
         },
         {
           "category": "SOUPS & SALADS",
-          "description": "add-on",
+          "description": null,
           "name": "MAISON SALAD - Grilled Chicken",
           "price": "$7"
         },
         {
           "category": "SOUPS & SALADS",
-          "description": "add-on",
+          "description": null,
           "name": "MAISON SALAD - Fried Gulf Oysters",
           "price": "$13"
         },
@@ -25534,7 +25600,7 @@
         },
         {
           "category": "ENTREES",
-          "description": "add-on",
+          "description": null,
           "name": "TABLEAU CHEESEBURGER - Add bacon",
           "price": "$3"
         },
@@ -25575,12 +25641,6 @@
           "price": "$8"
         },
         {
-          "category": "SOUPS & SALADS",
-          "description": "add-on",
-          "name": "MAISON SALAD - Gulf Shrimp",
-          "price": "$10"
-        },
-        {
           "category": "ENTREES",
           "description": "andouille & cracklin crusted Gulf fish, grilled asparagus, Crystal beurre blanc, chive aioli",
           "name": "ANDOUILLE CRUSTED FISH",
@@ -25603,12 +25663,42 @@
           "description": "sweet potato pave, saut\u00e9ed arugula, shallot butter, topped with seared foie gras",
           "name": "PETIT FILET",
           "price": "$56"
+        },
+        {
+          "category": "Holiday Feasting - First Course",
+          "description": "tossed in Steen's cane vinegar glaze, topped with warm crumbled goat cheese",
+          "name": "ROASTED BEETS & FRIED BRUSSELS SPROUTS",
+          "price": null
+        },
+        {
+          "category": "Holiday Feasting - Second Course",
+          "description": "rock shrimp \u00e9touff\u00e9e served in a puff pastry shell, topped with jumbo lump crab",
+          "name": "ROCK SHRIMP \u00c9TOUFF\u00c9E EN VOL-AU-VENT",
+          "price": null
+        },
+        {
+          "category": "Holiday Feasting - Third Course",
+          "description": "over a sweet potato & chestnut hash, served with broccolini & red pepper toum sauce",
+          "name": "GRILLED LAMB CHOP",
+          "price": null
+        },
+        {
+          "category": "Holiday Feasting - Fourth Course",
+          "description": "with bourbon eggnog anglaise served with bourbon ice cream and topped with Creole pecans",
+          "name": "CINNAMON BREAD PUDDING",
+          "price": null
+        },
+        {
+          "category": "R\u00e9veillon Cocktail",
+          "description": "Chopin Vodka, Wonderbird Gin, White Cranberry, Rosemary Syrup",
+          "name": "SILENT NIGHT",
+          "price": "$14"
         }
       ],
       "key": "tableau",
       "name": "Tableau",
       "sourceURL": "https://www.tableaufrenchquarter.com/menus/",
-      "verifiedAt": "2026-10-27T18:41:50+00:00"
+      "verifiedAt": "2026-12-13T19:34:07+00:00"
     },
     {
       "items": [
