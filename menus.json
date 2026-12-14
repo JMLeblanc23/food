@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-14T16:58:35+00:00",
-  "itemCount": 5192,
+  "generatedAt": "2026-12-14T20:49:58+00:00",
+  "itemCount": 5191,
   "schemaVersion": 1,
   "venueCount": 86,
   "venues": [
@@ -25856,14 +25856,14 @@
       "key": "teds frostop",
       "name": "Ted's Frostop",
       "sourceURL": "https://www.tedsfrostop.com/menu",
-      "verifiedAt": "2026-10-28T12:07:28+00:00"
+      "verifiedAt": "2026-12-14T20:49:16+00:00"
     },
     {
       "items": [
         {
           "category": null,
           "description": "With curry dipping sauce",
-          "name": "Crab Rangoon",
+          "name": "Fried Wonton",
           "price": "$8.00/2"
         },
         {
@@ -25874,6 +25874,12 @@
         },
         {
           "category": null,
+          "description": "Fried wonton stuffed with crab meat and cream cheese served w/ sweet chili sauce",
+          "name": "Crab Rangoon",
+          "price": "$8.00/5"
+        },
+        {
+          "category": null,
           "description": "Crab Rangoon stuffed with jalape\u00f1o served w/ sweet chili sauce topped with sriracha",
           "name": "Jalape\u00f1o Crab Rangoon",
           "price": "$8.00/4"
@@ -25881,31 +25887,25 @@
         {
           "category": null,
           "description": "Fried chicken wings saut\u00e9ed with sweet & spicy Thai sauce",
-          "name": "Thai Sweet & Spicy Wings",
+          "name": "Sweet & Spicy Thai Wings",
           "price": "$13.00/6"
         },
         {
           "category": null,
           "description": "Deep fried veggies roll served w/ sweet chili sauce",
-          "name": "Veggie Rolls",
+          "name": "Veggie Roll",
           "price": "$7.00/4"
         },
         {
           "category": null,
-          "description": "Deep fried tofu crispy outside, tender inside served w/ sweet chili sauce topped with crushed peanuts",
+          "description": "Deep fried tofu crispy outside , tender inside served w/ sweet chili sauce topped with crushed peanuts",
           "name": "Fried Tofu",
           "price": "$8.00"
         },
         {
           "category": null,
-          "description": "Mixed fresh veggies wrapped with rice paper served w/ sweet chili and peanut sauce",
+          "description": "Mixed fresh fresh veggies wrapped with rice paper served w/ sweet chili and peanut sauce. Add Shrimp +$4",
           "name": "Fresh Spring Rolls",
-          "price": null
-        },
-        {
-          "category": null,
-          "description": "Add Shrimp +$4",
-          "name": "Fresh Spring Rolls with Shrimp",
           "price": null
         },
         {
@@ -25917,7 +25917,7 @@
         {
           "category": null,
           "description": "Deep fried battered squid with sweet chili sauce topped with crushed peanuts",
-          "name": "Fried Calamari",
+          "name": "Fried Squid",
           "price": null
         },
         {
@@ -25941,42 +25941,36 @@
         {
           "category": null,
           "description": "Served with Thai homemade seafood sauce",
-          "name": "Grilled Salmon",
+          "name": "Fried Seafood",
           "price": "$16"
         },
         {
           "category": null,
-          "description": "Shredded green papaya with Thai fish sauce, tomato, lime, carrot and peanut",
+          "description": "Shredded green papaya with Thai fish sauce, tomato, lime, carrot and peanut. Add 2 shrimp +$3",
           "name": "Papaya Salad",
           "price": "$12.00"
         },
         {
           "category": null,
-          "description": "Add 2 shrimp +$3",
-          "name": "Papaya Salad with Shrimp",
-          "price": null
-        },
-        {
-          "category": null,
           "description": "Chopped Chicken mixed with Thai dressing and roasted rice",
-          "name": "Larb Chicken",
+          "name": "Chicken Salad",
           "price": "$13.00"
         },
         {
           "category": null,
           "description": "Grill beef mixed with Thai dressing and crushed roasted rice topping",
-          "name": "Larb Beef",
+          "name": "Beef Salad",
           "price": null
         },
         {
           "category": null,
           "description": "Fried tofu mixed with Thai dressing and crushed roasted rice topping",
-          "name": "Larb Tofu",
+          "name": "Tofu Salad",
           "price": "$11.00"
         },
         {
           "category": null,
-          "description": "Spicy hot and sour soup with lemongrass, lime leaves, carrots, mushroom and onion",
+          "description": "Spicy hot and sour soup with lemongrass, lime leaves, carrots, mushroom and onion. With choice of: Tofu, Veggie, or Chicken +$2.00, Shrimp +$3.00 | Spice Level: None, Medium, Hot, Thai Hot-(Use Caution)",
           "name": "Tom Yum Soup",
           "price": null
         },
@@ -25988,14 +25982,14 @@
         },
         {
           "category": null,
-          "description": "Served with Shrimp, Calamari, and Mussel",
-          "name": "Tom Yum Seafood",
+          "description": "Served with Shrimp, Calamari, and Mussel. Add Coconut Milk+$1",
+          "name": "Seafood Soup",
           "price": "$17.00"
         },
         {
           "category": null,
-          "description": "Add Coconut Milk +$1",
-          "name": "Tom Yum Seafood with Coconut Milk",
+          "description": "With choice of: Tofu, Veggie, or Chicken +$2.00, Beef +$3.00, Shrimp +$4.00, Combo +$9.00, Seafood +$10.00 | Spice Level: None, Medium, Hot, Thai Hot (Use Caution)",
+          "name": "Curry",
           "price": null
         },
         {
@@ -26025,7 +26019,7 @@
         {
           "category": null,
           "description": "Stir fried flat rice noodle with bell pepper, onion, carrot, basil, and chili sauce",
-          "name": "Pad Kee Mao",
+          "name": "Drunken Noodle",
           "price": null
         },
         {
@@ -26037,7 +26031,7 @@
         {
           "category": null,
           "description": "Stir fried glass noodle with egg, onions, cabbage, broccoli, carrot",
-          "name": "Pad Woon Sen",
+          "name": "Glass Noodle",
           "price": null
         },
         {
@@ -26060,14 +26054,14 @@
         },
         {
           "category": null,
-          "description": "Bell pepper, onion, basil, chili sauce",
-          "name": "Spicy Basil Stir Fry",
+          "description": "Bell pepper, onion, basil , chill sauce",
+          "name": "Pad Kra Pao",
           "price": null
         },
         {
           "category": null,
-          "description": "Deep fried eggplant, saut\u00e9ed with bell pepper, onion, basil, chili sauce",
-          "name": "Eggplant Stir Fry",
+          "description": "Depp fried eggplant, sauteed with bell pepper, onion, basil, chili sauce",
+          "name": "Eggplant",
           "price": null
         },
         {
@@ -26079,25 +26073,25 @@
         {
           "category": null,
           "description": "Stir fried garlic, white pepper on top off steamed mixed veggies",
-          "name": "Garlic Pepper Stir Fry",
+          "name": "Garlic Stir Fry",
           "price": null
         },
         {
           "category": null,
-          "description": "Stir fried chopped chicken, onion, basil with a fried egg on top | No choice of protein",
-          "name": "Pad Kra Pao",
+          "description": "Stir fried chopped chicken, onion, basil with a fried egg on top| No choice of protein",
+          "name": "Basil Chicken",
           "price": "$18.00"
         },
         {
           "category": null,
-          "description": "Sweet mango served with house made sweet sticky rice, topped with sweet coconut milk and sesame seeds",
+          "description": "Sweet mango served with house made sweet sticky rice. topped with sweet coconut milk and sesame seeds",
           "name": "Mango Sticky Rice",
           "price": "$10.00"
         },
         {
           "category": null,
           "description": "Roti flatbread filled with condensed milk and nutella",
-          "name": "Nutella Roti",
+          "name": "Roti with Condensed Milk and Nutella",
           "price": null
         },
         {
@@ -26109,7 +26103,7 @@
         {
           "category": null,
           "description": "Two pieces of beignets served with a scoop of homemade ice cream",
-          "name": "Beignets",
+          "name": "Beignets with Ice Cream",
           "price": null
         },
         {
@@ -26121,7 +26115,7 @@
         {
           "category": null,
           "description": "One piece of roti flatbread",
-          "name": "Roti",
+          "name": "Roti Flatbread",
           "price": "$3.00"
         },
         {
@@ -26134,7 +26128,7 @@
       "key": "thaid up",
       "name": "Thai'd Up",
       "sourceURL": "https://thaidup.co/menu",
-      "verifiedAt": "2026-10-28T12:07:35+00:00"
+      "verifiedAt": "2026-12-14T20:49:21+00:00"
     },
     {
       "items": [
