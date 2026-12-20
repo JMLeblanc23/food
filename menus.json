@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-19T23:51:34+00:00",
-  "itemCount": 5191,
+  "generatedAt": "2026-12-20T02:53:13+00:00",
+  "itemCount": 5245,
   "schemaVersion": 1,
   "venueCount": 86,
   "venues": [
@@ -26953,70 +26953,388 @@
     {
       "items": [
         {
-          "category": "Happy Hour",
-          "description": "Happy Hour special",
-          "name": "BBQ pistolette sliders",
-          "price": null
+          "category": "BBQ Always Smokin' Ribs",
+          "description": "Tender & meaty loin back ribs",
+          "name": "1/2 Rack with 1 Side",
+          "price": "$24.00"
         },
         {
-          "category": "Happy Hour",
-          "description": "$2 off during Happy Hour",
-          "name": "Draft beer",
-          "price": null
+          "category": "BBQ Always Smokin' Ribs",
+          "description": "Tender & meaty loin back ribs",
+          "name": "Whole Rack",
+          "price": "$38.00"
         },
         {
-          "category": "Happy Hour",
-          "description": "$2 off during Happy Hour",
-          "name": "Wine",
-          "price": null
+          "category": "BBQ Always Smokin' Ribs",
+          "description": "Tender & meaty loin back ribs",
+          "name": "Whole Rack with 1 Large Side",
+          "price": "$41.00"
         },
         {
-          "category": "Happy Hour",
-          "description": "$2 off during Happy Hour",
-          "name": "Cocktails",
-          "price": null
+          "category": "BBQ Always Smokin' Ribs",
+          "description": "Tender & meaty loin back ribs",
+          "name": "Whole Rack with 2 Small Sides",
+          "price": "$41.00"
         },
         {
-          "category": "Specials",
-          "description": "Home made flour tortillas with brisket, crema, salsa verde + cilantro and onions",
-          "name": "Taco Thursday - brisket taco",
-          "price": null
+          "category": "Sandwiches",
+          "description": "Served on white bread or bun. Comes with choice of 1 side",
+          "name": "Pulled Pork",
+          "price": "$14.00"
         },
         {
-          "category": "Specials",
-          "description": "Home made flour tortillas with pork, mango salsa + pickled red onions",
-          "name": "Taco Thursday - pork taco",
-          "price": null
+          "category": "Sandwiches",
+          "description": "Served on white bread or bun. Comes with choice of 1 side",
+          "name": "Beef Brisket",
+          "price": "$15.50"
         },
         {
-          "category": "Specials",
-          "description": "$5 spicy margs all day on Taco Thursday",
-          "name": "Spicy margs",
-          "price": null
+          "category": "Sandwiches",
+          "description": "When available. Served on white bread or bun. Comes with choice of 1 side",
+          "name": "Brisket Burnt Ends",
+          "price": "$16.50"
         },
         {
-          "category": "Specials",
-          "description": "Get it til it's gone",
-          "name": "Pastrami",
-          "price": null
+          "category": "Sandwiches",
+          "description": "Served on white bread or bun. Comes with choice of 1 side",
+          "name": "Sausage",
+          "price": "$14.50"
         },
         {
-          "category": "Specials",
-          "description": "Best when paired with one of our house made daiquiris",
-          "name": "Pastrami sandwich",
-          "price": null
+          "category": "Dinner Salad",
+          "description": "Arugula with pickled red onions, tomatoes and cucumbers. With smoked tomato & onion dressing (Original or Vinaigrette)",
+          "name": "Dinner Salad",
+          "price": "$11.00"
         },
         {
-          "category": "Specials",
+          "category": "Plates",
+          "description": "Served with 2 sides",
+          "name": "Pork Ribs (4)",
+          "price": "$22.00"
+        },
+        {
+          "category": "Plates",
+          "description": "Served with 2 sides",
+          "name": "1/4 Chicken (Dark)",
+          "price": "$15.00"
+        },
+        {
+          "category": "Plates",
+          "description": "Served with 2 sides",
+          "name": "1/2 Chicken (Dark)",
+          "price": "$19.00"
+        },
+        {
+          "category": "Plates",
+          "description": "Served with 2 sides",
+          "name": "Sausage Plate (3)",
+          "price": "$20.00"
+        },
+        {
+          "category": "Plates",
+          "description": "Meats: Pulled Pork, Beef Brisket (+$2.00), 2 Ribs (+$1.00), 1/4 Chicken, 1 1/2 Link Sausage, Brisket Burnt Ends (when available) +$2.00",
+          "name": "2 Meat Combo with 1 Side",
+          "price": "$22.00"
+        },
+        {
+          "category": "Plates",
+          "description": "Meats: Pulled Pork, Beef Brisket (+$2.00), 2 Ribs (+$1.00), 1/4 Chicken, 1 1/2 Link Sausage, Brisket Burnt Ends (when available) +$2.00",
+          "name": "2 Meat Combo with 2 Side",
+          "price": "$24.00"
+        },
+        {
+          "category": "Plates",
+          "description": "Meats: Pulled Pork, Beef Brisket (+$2.00), 2 Ribs (+$1.00), 1/4 Chicken, 1 1/2 Link Sausage, Brisket Burnt Ends (when available) +$2.00",
+          "name": "3 Meat Combo with 1 Side",
+          "price": "$28.00"
+        },
+        {
+          "category": "Plates",
+          "description": "Meats: Pulled Pork, Beef Brisket (+$2.00), 2 Ribs (+$1.00), 1/4 Chicken, 1 1/2 Link Sausage, Brisket Burnt Ends (when available) +$2.00",
+          "name": "3 Meat Combo with 2 Side",
+          "price": "$30.00"
+        },
+        {
+          "category": "Plates",
+          "description": "A little pork, a little brisket, with 2 ribs",
+          "name": "The 'W' Special with 1 Side",
+          "price": "$24.00"
+        },
+        {
+          "category": "Plates",
+          "description": "A little pork, a little brisket, with 2 ribs",
+          "name": "The 'W' Special with 2 Side",
+          "price": "$26.00"
+        },
+        {
+          "category": "Sides",
           "description": null,
-          "name": "House made daiquiris",
+          "name": "Cornbread Muffins (2)",
+          "price": "$4.00"
+        },
+        {
+          "category": "Sides",
+          "description": null,
+          "name": "Coleslaw (1/2 Pint)",
+          "price": "$4.00"
+        },
+        {
+          "category": "Sides",
+          "description": null,
+          "name": "Coleslaw (Pint)",
+          "price": "$7.00"
+        },
+        {
+          "category": "Sides",
+          "description": "With smoked tomato & onion dressing (Original Creamy or Vinaigrette) | As a Side +$1.00",
+          "name": "Green Salad",
+          "price": "$5.00"
+        },
+        {
+          "category": "Sides",
+          "description": null,
+          "name": "Potato Salad (1/2 Pint)",
+          "price": "$4.50"
+        },
+        {
+          "category": "Sides",
+          "description": null,
+          "name": "Potato Salad (Pint)",
+          "price": "$7.50"
+        },
+        {
+          "category": "Sides",
+          "description": null,
+          "name": "Baked Beans (1/2 Pint)",
+          "price": "$4.50"
+        },
+        {
+          "category": "Sides",
+          "description": null,
+          "name": "Baked Beans (Pint)",
+          "price": "$7.50"
+        },
+        {
+          "category": "Sides",
+          "description": null,
+          "name": "Mac & Cheese (1/2 Pint)",
+          "price": "$4.50"
+        },
+        {
+          "category": "Sides",
+          "description": null,
+          "name": "Mac & Cheese (Pint)",
+          "price": "$7.50"
+        },
+        {
+          "category": "A La Carte",
+          "description": null,
+          "name": "Individual Rib",
+          "price": "$4.50"
+        },
+        {
+          "category": "A La Carte",
+          "description": null,
+          "name": "Individual Link Sausage",
+          "price": "$5.00"
+        },
+        {
+          "category": "A La Carte",
+          "description": null,
+          "name": "1/4 Chicken (Dark Only)",
+          "price": "$6.00"
+        },
+        {
+          "category": "A La Carte",
+          "description": null,
+          "name": "Side of Jalapenos",
+          "price": "$0.75"
+        },
+        {
+          "category": "Desserts",
+          "description": "By the slice \u2022 Homemade using local ingredients (when possible)",
+          "name": "Pecan Pie",
+          "price": "$5.50"
+        },
+        {
+          "category": "Desserts",
+          "description": "By the slice \u2022 Homemade using local ingredients (when possible)",
+          "name": "Key Lime Pie",
+          "price": "$5.50"
+        },
+        {
+          "category": "Desserts",
+          "description": "By the slice \u2022 Homemade using local ingredients (when possible)",
+          "name": "Peanut Butter Pie",
+          "price": "$5.50"
+        },
+        {
+          "category": "Meats per Pound",
+          "description": null,
+          "name": "Whole Rack Ribs",
+          "price": "$38.00"
+        },
+        {
+          "category": "Meats per Pound",
+          "description": null,
+          "name": "Whole Chicken",
+          "price": "$20.00"
+        },
+        {
+          "category": "Meats per Pound",
+          "description": null,
+          "name": "4 Links Sausage",
+          "price": "$19.00"
+        },
+        {
+          "category": "Sides",
+          "description": null,
+          "name": "Cornbread Muffins (24)",
+          "price": "$36.00"
+        },
+        {
+          "category": "Sides",
+          "description": null,
+          "name": "Coleslaw (Gallon)",
+          "price": "$35.00"
+        },
+        {
+          "category": "Sides",
+          "description": "With smoked tomato & onion dressing (Original Creamy or Vinaigrette)",
+          "name": "Green Salad (Gallon)",
+          "price": "$36.00"
+        },
+        {
+          "category": "Sides",
+          "description": null,
+          "name": "Potato Salad (Gallon)",
+          "price": "$39.00"
+        },
+        {
+          "category": "Sides",
+          "description": null,
+          "name": "Baked Beans (Gallon)",
+          "price": "$39.00"
+        },
+        {
+          "category": "Sides",
+          "description": null,
+          "name": "Mac & Cheese (Gallon)",
+          "price": "$39.00"
+        },
+        {
+          "category": "Desserts",
+          "description": null,
+          "name": "Whole Pie (8 Slices)",
+          "price": "$37.00"
+        },
+        {
+          "category": "Merchandise",
+          "description": null,
+          "name": "Spice Rub",
+          "price": "$10.00/Pound"
+        },
+        {
+          "category": "Merchandise",
+          "description": null,
+          "name": "Bottled BBQ Sauce",
+          "price": "$8.00/Pint"
+        },
+        {
+          "category": "Merchandise",
+          "description": null,
+          "name": "Salad Dressing",
+          "price": "$8.00/Pint"
+        },
+        {
+          "category": "Party Package",
+          "description": "1 lb pork, 1 lb brisket, 4 chicken quarters, 5 sausage links, 1 rack of ribs, 6 pints of sides",
+          "name": "#1 One of Everything",
+          "price": "$177.00/+"
+        },
+        {
+          "category": "Party Package",
+          "description": null,
+          "name": "#2 Four Pounds of Pork",
+          "price": "$125.00/+"
+        },
+        {
+          "category": "Party Package",
+          "description": null,
+          "name": "#3 Four Pounds of Brisket",
+          "price": "$178.00/+"
+        },
+        {
+          "category": "Party Package",
+          "description": null,
+          "name": "#4 Four Racks of Ribs",
+          "price": "$195.00/+"
+        },
+        {
+          "category": "Party Package",
+          "description": null,
+          "name": "#5 20 Links of Sausage",
+          "price": "$140.00/+"
+        },
+        {
+          "category": "Party Package",
+          "description": null,
+          "name": "#6 Sixteen Chicken Quarters (24 pieces)",
+          "price": "$132.00/+"
+        },
+        {
+          "category": "Party Package",
+          "description": "Half a portion of any 2 meats from #2 through #6",
+          "name": "#7 Half and Half",
           "price": null
+        },
+        {
+          "category": "Merchandise",
+          "description": null,
+          "name": "The Joint Trucker Hat",
+          "price": "$20.00"
+        },
+        {
+          "category": "Merchandise",
+          "description": "\"The Joint Always Smokin...BBQ New Orleans\" Text and illustrated design by local artist: our shop, the smoker, and a prominently featured very majestic pigeon! -Men's or Women's cut- *please call to check availability of sizes/colors",
+          "name": "The Joint T-Shirt",
+          "price": "$20.00"
+        },
+        {
+          "category": "Merchandise",
+          "description": null,
+          "name": "The Joint Bbq Koozies (yellow/brown)",
+          "price": "$3.00"
+        },
+        {
+          "category": "Merchandise",
+          "description": "Our tomato based BBQ Sauce in an 16oz Mason Jar",
+          "name": "The Joint BBQ Sauce",
+          "price": "$8.00"
+        },
+        {
+          "category": "Merchandise",
+          "description": "In-house blended BBQ Rub that we use on pork butts for our pulled pork. It is perfect for all large cuts of meat",
+          "name": "1# Butt Rub",
+          "price": "$10.00"
+        },
+        {
+          "category": "Merchandise",
+          "description": "In-house blended BBQ Rub that we use on our pork ribs and chicken",
+          "name": "1# Rib & Chicken Rub",
+          "price": "$10.00"
+        },
+        {
+          "category": "Merchandise",
+          "description": "In-house blended BBQ Rub that we use on our brisket",
+          "name": "1# Brisket Rub",
+          "price": "$10.00"
         }
       ],
       "key": "the joint",
       "name": "The Joint",
-      "sourceURL": "http://alwayssmokin.com/new-orleans-the-joint-happy-hours-specials",
-      "verifiedAt": "2026-11-03T13:09:09+00:00"
+      "sourceURL": "http://alwayssmokin.com/new-orleans-the-joint-food-menu",
+      "verifiedAt": "2026-12-20T02:52:42+00:00"
     },
     {
       "items": [
@@ -27084,7 +27402,7 @@
           "category": "Appetizer",
           "description": null,
           "name": "Buff Chicken Nachos",
-          "price": null
+          "price": "$16.50"
         },
         {
           "category": "Soup",
@@ -27154,7 +27472,7 @@
         },
         {
           "category": "Salads",
-          "description": "mixed greens, avocado, cilantro, cucumbers, wontons strips with seared mid-rare Tuna w/ Hawaiian Vinaigrette",
+          "description": "mixed greens, avocado, cilantro, cucumbers, wontons strips with grilled shrimp w/ Hawaiian Vinaigrette",
           "name": "AUNT IRMA'S HAWAIIAN SALAD",
           "price": "$18.00"
         },
@@ -27340,27 +27658,33 @@
         },
         {
           "category": "Desserts",
-          "description": "chocolate cake, with chocolate mouse and chocolate icing with chocolate sprinkles",
+          "description": "chocolate cake, with chocolate mouse and chocolate icing with chocolate sprinkles OUT OF STOCK",
           "name": "CHOCOLATE ON CHOCOLATE CAKE",
           "price": "$8.50"
         },
         {
           "category": "Desserts",
-          "description": null,
+          "description": "OUT OF STOCK",
           "name": "CheeseCake",
           "price": "$8.50"
         },
         {
           "category": "Desserts",
-          "description": null,
+          "description": "OUT OF STOCK",
           "name": "Tres Leche",
+          "price": "$8.50"
+        },
+        {
+          "category": "Desserts",
+          "description": null,
+          "name": "Tuxedo Cake",
           "price": "$8.50"
         }
       ],
       "key": "the munch factory",
       "name": "The Munch Factory",
       "sourceURL": "https://www.themunchfactory.net/menu/the-munch-factory-6514-congress-dr",
-      "verifiedAt": "2026-11-03T13:09:17+00:00"
+      "verifiedAt": "2026-12-20T02:52:48+00:00"
     },
     {
       "items": [
