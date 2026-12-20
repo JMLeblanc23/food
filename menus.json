@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-20T18:06:24+00:00",
-  "itemCount": 5245,
+  "generatedAt": "2026-12-20T21:09:11+00:00",
+  "itemCount": 5401,
   "schemaVersion": 1,
-  "venueCount": 86,
+  "venueCount": 88,
   "venues": [
     {
       "items": [
@@ -7347,6 +7347,692 @@
       "name": "Dakar NOLA",
       "sourceURL": "https://www.dakarnola.com/tasting-menu",
       "verifiedAt": "2026-11-14T13:37:45+00:00"
+    },
+    {
+      "items": [
+        {
+          "category": "Antipasti",
+          "description": null,
+          "name": "Eggplant Rollatini",
+          "price": "$16"
+        },
+        {
+          "category": "Antipasti",
+          "description": null,
+          "name": "Mortadella & Fresh Mozzarella",
+          "price": "$14"
+        },
+        {
+          "category": "Antipasti",
+          "description": null,
+          "name": "Jumbo Lump Crab Cocktail",
+          "price": "$22"
+        },
+        {
+          "category": "Antipasti",
+          "description": null,
+          "name": "Blue Crab Stuffed Mushrooms",
+          "price": "$18"
+        },
+        {
+          "category": "Antipasti",
+          "description": null,
+          "name": "Fried Mozzarella",
+          "price": "$15"
+        },
+        {
+          "category": "Antipasti",
+          "description": null,
+          "name": "Mussels Marinara",
+          "price": "$16"
+        },
+        {
+          "category": "Insalata",
+          "description": null,
+          "name": "Caesar Salad",
+          "price": "$14"
+        },
+        {
+          "category": "Insalata",
+          "description": null,
+          "name": "Daughter's Salad",
+          "price": "$15"
+        },
+        {
+          "category": "Insalata",
+          "description": null,
+          "name": "Chilled Shrimp Salad",
+          "price": "$16"
+        },
+        {
+          "category": "Contorni",
+          "description": null,
+          "name": "Garlic Bread",
+          "price": "$8"
+        },
+        {
+          "category": "Contorni",
+          "description": null,
+          "name": "Spaghetti Marinara",
+          "price": "$14"
+        },
+        {
+          "category": "Contorni",
+          "description": null,
+          "name": "Greens in Parm Broth",
+          "price": "$10"
+        },
+        {
+          "category": "Contorni",
+          "description": null,
+          "name": "Spaghetti al Burro",
+          "price": "$14"
+        },
+        {
+          "category": "Pasta",
+          "description": null,
+          "name": "Shrimp Fra Diavolo",
+          "price": "$28"
+        },
+        {
+          "category": "Pasta",
+          "description": null,
+          "name": "Wood-Fired Lasagna",
+          "price": "$32"
+        },
+        {
+          "category": "Pasta",
+          "description": null,
+          "name": "Spaghetti & Meatballs",
+          "price": "$26"
+        },
+        {
+          "category": "Pasta",
+          "description": null,
+          "name": "Rigatoni alla Vodka",
+          "price": "$28"
+        },
+        {
+          "category": "Pasta",
+          "description": null,
+          "name": "Clams & Tonnarelli al Nero",
+          "price": "$29"
+        },
+        {
+          "category": "Daughter's Classics",
+          "description": null,
+          "name": "Chicken Piccata",
+          "price": "$35"
+        },
+        {
+          "category": "Daughter's Classics",
+          "description": null,
+          "name": "Veal Marsala",
+          "price": "$48"
+        },
+        {
+          "category": "Daughter's Classics",
+          "description": null,
+          "name": "Chicken Parm",
+          "price": "$32"
+        },
+        {
+          "category": "Daughter's Classics",
+          "description": null,
+          "name": "Steak Pizzaiola",
+          "price": "$35"
+        },
+        {
+          "category": "Daughter's Classics",
+          "description": null,
+          "name": "Redfish Saltimbocca",
+          "price": "$36"
+        },
+        {
+          "category": "Daughter's Classics",
+          "description": null,
+          "name": "Shrimp Scampi",
+          "price": "$28"
+        },
+        {
+          "category": "Daughter's Classics",
+          "description": null,
+          "name": "Pork Scarpariello",
+          "price": "$26"
+        },
+        {
+          "category": "Specialty Cocktails",
+          "description": "lazzaroni amaretto, reposado tequila, cardamom, lemon, lime oleo & egg white",
+          "name": "Daughter's Riffs & Rants",
+          "price": null
+        },
+        {
+          "category": "Specialty Cocktails",
+          "description": "blanco tequila, mommenpop blood orange, house sour, nocello & lime oleo",
+          "name": "The Italian Margherita",
+          "price": "$15"
+        },
+        {
+          "category": "Specialty Cocktails",
+          "description": "big easy bourbon, sarti rosa, amaro & lemon",
+          "name": "Upper Plane",
+          "price": "$16"
+        },
+        {
+          "category": "Specialty Cocktails",
+          "description": "j&b scotch, el guapo ginger-honey, lemon & laphroaig rinse",
+          "name": "Papa's Penicillin",
+          "price": "$14"
+        },
+        {
+          "category": "Specialty Cocktails",
+          "description": "gin mare, dolin dry vermouth, gordal olive brine, orange bitters & olive oil",
+          "name": "Super Special Martini",
+          "price": "$18"
+        },
+        {
+          "category": "Specialty Cocktails",
+          "description": "cynar, dolin rouge vermouth, lemon & orange bitters",
+          "name": "Bitter Giuseppe",
+          "price": "$15"
+        },
+        {
+          "category": "Specialty Cocktails",
+          "description": "dark rum, aperol, coconut milk, pineapple & orange",
+          "name": "Mama's Frozen Painkiller",
+          "price": "$14"
+        },
+        {
+          "category": "Classic Cocktails",
+          "description": "aperol, amaro montenegro, fraise des bois, lemon, sparkling ros\u00e9",
+          "name": "Spritzes",
+          "price": null
+        },
+        {
+          "category": "Classic Cocktails",
+          "description": "gin, italicus rosolio di bergamotto, orange bitters, prosecco",
+          "name": "Ode to Lioness",
+          "price": "$14"
+        },
+        {
+          "category": "Classic Cocktails",
+          "description": "sarti rosa, st. germain, gran classico, prosecco",
+          "name": "Ciao Bella",
+          "price": "$12"
+        },
+        {
+          "category": "Classic Cocktails",
+          "description": "vodka, limoncello, chambord, lavender, sparkling ros\u00e9",
+          "name": "Mambo Italiano",
+          "price": "$14"
+        },
+        {
+          "category": "Classic Cocktails",
+          "description": "bourbon, sweet vermouth & angostura",
+          "name": "Classics",
+          "price": null
+        },
+        {
+          "category": "Classic Cocktails",
+          "description": "bourbon, lemon, sugar & egg white",
+          "name": "Whiskey Sour",
+          "price": "$14"
+        },
+        {
+          "category": "Classic Cocktails",
+          "description": "bourbon, steen's, angostura & regan's bitters",
+          "name": "Old Fashioned",
+          "price": "$14"
+        },
+        {
+          "category": "Classic Cocktails",
+          "description": "rye, sugar, & peychaud's bitters",
+          "name": "Sazerac",
+          "price": "$13"
+        },
+        {
+          "category": "Classic Cocktails",
+          "description": "gin or vodka & dry vermouth rinse",
+          "name": "Martini",
+          "price": null
+        },
+        {
+          "category": "Classic Cocktails",
+          "description": "gin or vodka & olive brine",
+          "name": "Dirty",
+          "price": "$15"
+        },
+        {
+          "category": "Classic Cocktails",
+          "description": "gin, citron vodka & lillet blanc",
+          "name": "Naltini",
+          "price": "$15"
+        },
+        {
+          "category": "Classic Cocktails",
+          "description": "gin, campari & sweet vermouth",
+          "name": "Negroni",
+          "price": null
+        },
+        {
+          "category": "Classic Cocktails",
+          "description": "mezcal, lillet blanc & suze",
+          "name": "Mezcal White",
+          "price": "$13"
+        },
+        {
+          "category": "Classic Cocktails",
+          "description": "rye whiskey, red aperitivo & bianco vermouth",
+          "name": "Grand Dame",
+          "price": "$14"
+        },
+        {
+          "category": "Wines by the Glass - Sparkling & Rose",
+          "description": null,
+          "name": "Charles Lafitte \u201cCuv\u00e9e Sp\u00e9ciale\u201d Brut Champagne NV",
+          "price": "$24"
+        },
+        {
+          "category": "Wines by the Glass - Sparkling & Rose",
+          "description": null,
+          "name": "Cesarini Sforza Trento Brut Ros\u00e9 NV",
+          "price": "$16"
+        },
+        {
+          "category": "Wines by the Glass - Sparkling & Rose",
+          "description": null,
+          "name": "G.D. Vajra \u201cRosabella\u201d Piemonte 2025",
+          "price": "$14"
+        },
+        {
+          "category": "Wines by the Glass - White",
+          "description": null,
+          "name": "Frecciarossa Provincia di Pavia Pinot Grigio 2024",
+          "price": "13"
+        },
+        {
+          "category": "Wines by the Glass - White",
+          "description": null,
+          "name": "Borgo Conventi Collio Sauvignon Blanc 2025",
+          "price": "$14"
+        },
+        {
+          "category": "Wines by the Glass - White",
+          "description": null,
+          "name": "Angelo Negro \u201cSerra Lupini\u201d Roero Arneis 2025",
+          "price": "$15"
+        },
+        {
+          "category": "Wines by the Glass - White",
+          "description": null,
+          "name": "Hartford Court Russian River Valley Chardonnay 2023",
+          "price": "$16"
+        },
+        {
+          "category": "Wines by the Glass - Red",
+          "description": null,
+          "name": "Frecciarossa \u201cCarillo\u201d Oltrep\u00f2 Pavese Pinot Noir 2023",
+          "price": "$14"
+        },
+        {
+          "category": "Wines by the Glass - Red",
+          "description": null,
+          "name": "Prelius Maremma Toscana Cabernet Sauvignon 2023",
+          "price": "$16"
+        },
+        {
+          "category": "Wines by the Glass - Red",
+          "description": null,
+          "name": "Podere Sassi \u201cCasa Mia\u201d Lazio Sangiovese Blend 2024",
+          "price": "$16"
+        },
+        {
+          "category": "Wines by the Glass - Red",
+          "description": null,
+          "name": "Feudo Montoni \u201cLagnusa\u201d Nero d\u2019Avola Sicily 2022",
+          "price": "$16"
+        },
+        {
+          "category": "Wines by the Glass - Red",
+          "description": null,
+          "name": "Prunotto \u201cOcchetti\u201d Langhe Nebbiolo 2022",
+          "price": "$17"
+        },
+        {
+          "category": "Beer",
+          "description": null,
+          "name": "Birra Italo-Americano Testarossa IPA",
+          "price": "8"
+        },
+        {
+          "category": "Beer",
+          "description": null,
+          "name": "Paradise Park American Lager",
+          "price": "6"
+        },
+        {
+          "category": "Beer",
+          "description": null,
+          "name": "Peroni N/A",
+          "price": "8"
+        },
+        {
+          "category": "Wines by the Bottle - Sparkling and Rose",
+          "description": null,
+          "name": "Caneva da Nani \u201cCol Fondo\u201d Guia di Valdobbiadene Brut NV",
+          "price": "$56"
+        },
+        {
+          "category": "Wines by the Bottle - Sparkling and Rose",
+          "description": null,
+          "name": "L\u2019Onesta Lambrusco di Sorbara NV",
+          "price": "$58"
+        },
+        {
+          "category": "Wines by the Bottle - Sparkling and Rose",
+          "description": null,
+          "name": "Tenuta la Piccola \u201cPicol Ross\u201d Lambrusco Dell\u2019Emilia 2024",
+          "price": "$70"
+        },
+        {
+          "category": "Wines by the Bottle - Sparkling and Rose",
+          "description": null,
+          "name": "Pierre Moncuit \u201cCoulmet\u201d Grand Cru Blanc de Blanc Champagne NV",
+          "price": "$145"
+        },
+        {
+          "category": "Wines by the Bottle - Sparkling and Rose",
+          "description": null,
+          "name": "Gaston Chiquet Brut Ros\u00e9 Premier Cru Champagne NV",
+          "price": "$150"
+        },
+        {
+          "category": "Wines by the Bottle - Sparkling and Rose",
+          "description": null,
+          "name": "B\u00e9r\u00e8che & Fils Cramant Grand Cru Extra Brut Champagne 2018",
+          "price": "$435"
+        },
+        {
+          "category": "Wines by the Bottle - Sparkling and Rose",
+          "description": null,
+          "name": "C\u00e9dric Bouchard \"Roses de Jeanne VV/R23\" Blanc de Noirs Champagne 2023",
+          "price": "$450"
+        },
+        {
+          "category": "Wines by the Bottle - White",
+          "description": null,
+          "name": "Mary Taylor Sicily Grillo 2025",
+          "price": "$40"
+        },
+        {
+          "category": "Wines by the Bottle - White",
+          "description": null,
+          "name": "Picollo Ernesto Gavi Cortese 2024",
+          "price": "$44"
+        },
+        {
+          "category": "Wines by the Bottle - White",
+          "description": null,
+          "name": "G.D. Vajra Langhe Riesling 2024",
+          "price": "$85"
+        },
+        {
+          "category": "Wines by the Bottle - White",
+          "description": null,
+          "name": "Occhipinti \u201cSP68 Bianco\u201d Terre Siciliane 2025",
+          "price": "$90"
+        },
+        {
+          "category": "Wines by the Bottle - Rose & Orange",
+          "description": null,
+          "name": "Tenuta delle Terre Nere Etna Rosato 2024",
+          "price": "$80"
+        },
+        {
+          "category": "Wines by the Bottle - Rose & Orange",
+          "description": null,
+          "name": "Tiberio Cerasuolo d\u2019Abruzzo 2025",
+          "price": "$90"
+        },
+        {
+          "category": "Wines by the Bottle - Rose & Orange",
+          "description": null,
+          "name": "Radikon \u201cSivi Pinot\u201d Friuli-Venezia Giulia 2024",
+          "price": "$120"
+        },
+        {
+          "category": "Wines by the Bottle - Red",
+          "description": null,
+          "name": "Cupertinum Copertino Riserva Negroamaro 2017",
+          "price": "$40"
+        },
+        {
+          "category": "Wines by the Bottle - Red",
+          "description": null,
+          "name": "Feudo Montoni \u201cLagnusa\u201d Sicily Nero d\u2019Avola 2022",
+          "price": "$65"
+        },
+        {
+          "category": "Wines by the Bottle - Red",
+          "description": null,
+          "name": "Castagnoli Chianti Classico Sangiovese 2021",
+          "price": "$85"
+        },
+        {
+          "category": "Wines by the Bottle - Red",
+          "description": null,
+          "name": "Benanti Etna Rosso Nerello Mascalese 2023",
+          "price": "$90"
+        },
+        {
+          "category": "Wines by the Bottle - Red",
+          "description": null,
+          "name": "COS Terre Siciliane Frapatto 2024",
+          "price": "$92"
+        },
+        {
+          "category": "Wines by the Bottle - Red",
+          "description": null,
+          "name": "La Torre Rosso di Montalcino Sangiovese 2024",
+          "price": "$105"
+        },
+        {
+          "category": "Wines by the Bottle - Red",
+          "description": null,
+          "name": "Camparo \u201cDomani\u201d Barolo Nebbiolo 2019",
+          "price": "$125"
+        },
+        {
+          "category": "Wines by the Bottle - Red",
+          "description": null,
+          "name": "Vietti \u201cLa Crena\u201d Barbera d\u2019Asti 2021",
+          "price": "$125"
+        },
+        {
+          "category": "Wines by the Bottle - Red",
+          "description": null,
+          "name": "Occhipinti \u201ciL Frapetto\u201d Terre Siciliane 2024",
+          "price": "$135"
+        },
+        {
+          "category": "Wines by the Bottle - Red",
+          "description": null,
+          "name": "Sassetti Livio Pertimali Brunello di Montalcino Sangiovese 2019",
+          "price": "$155"
+        },
+        {
+          "category": "Wines by the Bottle - Red",
+          "description": null,
+          "name": "Luigi Giordano \u201cMontestefano\u201d Barbaresco Nebbiolo 2020",
+          "price": "$175"
+        },
+        {
+          "category": "Wines by the Bottle - Red",
+          "description": null,
+          "name": "Giacomo Fenocchio \u201cBussia\u201d Barolo Nebbiolo 2021",
+          "price": "$225"
+        },
+        {
+          "category": "Wines by the Bottle - Red",
+          "description": null,
+          "name": "Frank Cornelissen \u201cMunjebel FM\u201d Castignoli di Sicilia Nerello Mascalese 2021",
+          "price": "$230"
+        },
+        {
+          "category": "Wines by the Bottle - Red",
+          "description": null,
+          "name": "Ar.Pe.Pe. \u201cNuova Regina\u201d Valtellina Superiore Nebbiolo 2016",
+          "price": "$295"
+        },
+        {
+          "category": "Dessert - Cioccolato",
+          "description": null,
+          "name": "Affogato",
+          "price": null
+        },
+        {
+          "category": "Dessert - Cioccolato",
+          "description": null,
+          "name": "Bada Bing Cherry Ice Cream Pie",
+          "price": null
+        },
+        {
+          "category": "Dessert - Coffee",
+          "description": null,
+          "name": "Espresso",
+          "price": null
+        },
+        {
+          "category": "Dessert - Coffee",
+          "description": null,
+          "name": "Latte",
+          "price": null
+        },
+        {
+          "category": "Dessert - Coffee",
+          "description": null,
+          "name": "Cappuccino",
+          "price": null
+        },
+        {
+          "category": "Dessert - Coffee",
+          "description": null,
+          "name": "Americano",
+          "price": null
+        },
+        {
+          "category": "Dessert - Coffee",
+          "description": null,
+          "name": "Drip Coffee",
+          "price": null
+        },
+        {
+          "category": "Dessert - Coffee",
+          "description": null,
+          "name": "Not Your Daughters Espresso Martini",
+          "price": null
+        },
+        {
+          "category": "Dessert - Cordials",
+          "description": null,
+          "name": "Nocello",
+          "price": null
+        },
+        {
+          "category": "Dessert - Cordials",
+          "description": null,
+          "name": "Grand Marnier",
+          "price": null
+        },
+        {
+          "category": "Dessert - Cordials",
+          "description": null,
+          "name": "Frangelico",
+          "price": null
+        },
+        {
+          "category": "Dessert - Cordials",
+          "description": null,
+          "name": "Chambord",
+          "price": null
+        },
+        {
+          "category": "Dessert - Cordials",
+          "description": null,
+          "name": "St. Germain",
+          "price": null
+        },
+        {
+          "category": "Dessert - Cordials",
+          "description": null,
+          "name": "Gran Classico",
+          "price": null
+        },
+        {
+          "category": "Dessert - Dessert Wines",
+          "description": null,
+          "name": "Haut-Mayne Sauternes 2023",
+          "price": null
+        },
+        {
+          "category": "Dessert - Dessert Wines",
+          "description": null,
+          "name": "Broadbent 10yr Tawny",
+          "price": null
+        },
+        {
+          "category": "Dessert - Dessert Wines",
+          "description": null,
+          "name": "Badia a Coltibuono Vin Santo Del Chianti Classico 2018",
+          "price": null
+        },
+        {
+          "category": "Aperitifs + Digestifs",
+          "description": null,
+          "name": "Limoncello",
+          "price": null
+        },
+        {
+          "category": "Aperitifs + Digestifs",
+          "description": null,
+          "name": "Sambuca",
+          "price": null
+        },
+        {
+          "category": "Aperitifs + Digestifs",
+          "description": null,
+          "name": "Fernet Branca",
+          "price": null
+        },
+        {
+          "category": "Aperitifs + Digestifs",
+          "description": null,
+          "name": "Meletti Amaro",
+          "price": null
+        },
+        {
+          "category": "Aperitifs + Digestifs",
+          "description": null,
+          "name": "Amaro Nonino",
+          "price": null
+        },
+        {
+          "category": "Aperitifs + Digestifs",
+          "description": null,
+          "name": "Montenegro Amaro",
+          "price": null
+        },
+        {
+          "category": "Aperitifs + Digestifs",
+          "description": null,
+          "name": "Amaro Averna",
+          "price": null
+        }
+      ],
+      "key": "daughters neighborhood italian",
+      "name": "Daughter's Neighborhood Italian",
+      "sourceURL": "https://daughtersnola.com/menu/",
+      "verifiedAt": "2026-12-20T21:08:38+00:00"
     },
     {
       "items": [
@@ -26749,6 +27435,272 @@
       "name": "The Blue Crab",
       "sourceURL": "https://thebluecrabnola.com/new-orleans-the-blue-crab-restaurant-and-oyster-bar-food-menu",
       "verifiedAt": "2026-12-15T13:20:16+00:00"
+    },
+    {
+      "items": [
+        {
+          "category": "Small Plates",
+          "description": "Fries, two cheese blend melted, drizzled with ranch.",
+          "name": "The Channel Cheese Fries",
+          "price": "$8.00"
+        },
+        {
+          "category": "Small Plates",
+          "description": "Potato skins, two cheese blend melted, crispy bacon, and drizzled with our signature honey mustard.",
+          "name": "Loaded Crispy Potato Skins",
+          "price": "$9.00"
+        },
+        {
+          "category": "Small Plates",
+          "description": "Crispy fries topped with our famous slow cooked roast beef gravy.",
+          "name": "Gravy Fries",
+          "price": "$10.00"
+        },
+        {
+          "category": "Small Plates",
+          "description": "Crispy fries topped with our famous slow cooked roast beef gravy and topped with a two cheese blend.",
+          "name": "Gravy Cheese Fries",
+          "price": "$11.00"
+        },
+        {
+          "category": "Small Plates",
+          "description": "Crispy fries, pulled pork, two cheese blend melted and drizzled with sriracha cream.",
+          "name": "Hangover Fries",
+          "price": "$11.00"
+        },
+        {
+          "category": "Small Plates",
+          "description": "Crispy mozzarella cheese sticks served with a marinara dipping sauce.",
+          "name": "Mozzarella Sticks",
+          "price": "$11.00"
+        },
+        {
+          "category": "Small Plates",
+          "description": "A blend of chicken, corn, chicken and black beans fried in a egg roll shell and served with a homemade southwest dipping sauce.",
+          "name": "Southwest Eggrolls",
+          "price": "$11.00"
+        },
+        {
+          "category": "Sandwiches",
+          "description": "Triple decker sandwich with ham, turkey, American cheese, lettuce, tomato, and honey mustard on three slices of bread \u2022 Add Bacon +$1.00",
+          "name": "The Irish Club",
+          "price": "$13.00"
+        },
+        {
+          "category": "Sandwiches",
+          "description": "Grilled chicken, Swiss, coleslaw, pickles, our signature honey mustard, between buttered Texas toast.",
+          "name": "The Third Street Chicken",
+          "price": "$14.00"
+        },
+        {
+          "category": "Sandwiches",
+          "description": "Beer battered fish, coleslaw, red onion, garlic aioli, pickles, on buttered bun.",
+          "name": "Magazine St. Fish Sandwich",
+          "price": "MKT"
+        },
+        {
+          "category": "Sandwiches",
+          "description": "A classic good ole grilled cheese served on buttered toast \u2022 Add Bacon +$1.00",
+          "name": "Grilled Cheese",
+          "price": "$6.00"
+        },
+        {
+          "category": "Wings",
+          "description": "Flavors: Buffalo, Ranch, Naked, Honey BBQ, Lemon Pepper. Extra sauce +$0.50. Served with celery, blue cheese or ranch.",
+          "name": "Wings - Half Dozen",
+          "price": "$9.50"
+        },
+        {
+          "category": "Wings",
+          "description": "Flavors: Buffalo, Ranch, Naked, Honey BBQ, Lemon Pepper. Extra sauce +$0.50. Served with celery, blue cheese or ranch.",
+          "name": "Wings - Dozen",
+          "price": "$16.50"
+        },
+        {
+          "category": "Baskets",
+          "description": "All baskets are served with fries and coleslaw and choice of cocktail or tartar sauce.",
+          "name": "Shrimp Basket",
+          "price": "$18.00"
+        },
+        {
+          "category": "Baskets",
+          "description": "All baskets are served with fries and coleslaw and choice of cocktail or tartar sauce.",
+          "name": "Fish Basket",
+          "price": "$17.00"
+        },
+        {
+          "category": "Baskets",
+          "description": "All baskets are served with fries and coleslaw and choice of cocktail or tartar sauce.",
+          "name": "Chicken Basket",
+          "price": "$10.00"
+        },
+        {
+          "category": "Baskets",
+          "description": "All baskets are served with fries and coleslaw and choice of cocktail or tartar sauce.",
+          "name": "Oyster Basket",
+          "price": "MKT"
+        },
+        {
+          "category": "Poboys",
+          "description": "Slowly roasted and cooked down into a homemade gravy. Dressed with mayo, lettuce, tomato and pickles.",
+          "name": "Roast Beef Poboy - 6 inch",
+          "price": "$10.00"
+        },
+        {
+          "category": "Poboys",
+          "description": "Slowly roasted and cooked down into a homemade gravy. Dressed with mayo, lettuce, tomato and pickles.",
+          "name": "Roast Beef Poboy - 10 inch",
+          "price": "$14.00"
+        },
+        {
+          "category": "Poboys",
+          "description": "Waffle fries drenched in roast beef, Hangover approved. Dressed with mayo, lettuce, tomato and pickles.",
+          "name": "Debris Fry Poboy - 6 inch",
+          "price": "$9.50"
+        },
+        {
+          "category": "Poboys",
+          "description": "Waffle fries drenched in roast beef, Hangover approved. Dressed with mayo, lettuce, tomato and pickles.",
+          "name": "Debris Fry Poboy - 10 inch",
+          "price": "$11.00"
+        },
+        {
+          "category": "Poboys",
+          "description": "Dressed with mayo, lettuce, tomato and pickles.",
+          "name": "Classic Fried Shrimp Poboy - 6 inch",
+          "price": "$11.00"
+        },
+        {
+          "category": "Poboys",
+          "description": "Dressed with mayo, lettuce, tomato and pickles.",
+          "name": "Classic Fried Shrimp Poboy - 10 inch",
+          "price": "$14.00"
+        },
+        {
+          "category": "Poboys",
+          "description": "8 inch only. Dressed with mayo, lettuce, tomato and pickles.",
+          "name": "Classic Fried Oyster Poboy",
+          "price": "MKT"
+        },
+        {
+          "category": "Poboys",
+          "description": "Large only. Dressed with mayo, lettuce, tomato and pickles.",
+          "name": "Half Fried Shrimp / Half Fried Oyster Poboy",
+          "price": "MKT"
+        },
+        {
+          "category": "Poboys",
+          "description": "Dressed with mayo, lettuce, tomato and pickles.",
+          "name": "BBQ Pulled Pork Poboy - 6 inch",
+          "price": "$11.00"
+        },
+        {
+          "category": "Poboys",
+          "description": "Dressed with mayo, lettuce, tomato and pickles.",
+          "name": "BBQ Pulled Pork Poboy - 10 inch",
+          "price": "$14.00"
+        },
+        {
+          "category": "Poboys",
+          "description": "Dressed with mayo, lettuce, tomato and pickles.",
+          "name": "Turkey Poboy - 6 inch",
+          "price": "$9.00"
+        },
+        {
+          "category": "Poboys",
+          "description": "Dressed with mayo, lettuce, tomato and pickles.",
+          "name": "Turkey Poboy - 10 inch",
+          "price": "$12.00"
+        },
+        {
+          "category": "Poboys",
+          "description": "Dressed with mayo, lettuce, tomato and pickles.",
+          "name": "Ham Poboy - 6 inch",
+          "price": "$9.00"
+        },
+        {
+          "category": "Poboys",
+          "description": "Dressed with mayo, lettuce, tomato and pickles.",
+          "name": "Ham Poboy - 10 inch",
+          "price": "$12.00"
+        },
+        {
+          "category": "Poboys",
+          "description": "Patton\u2019s famous hot sausage patty. Dressed with mayo, lettuce, tomato and pickles.",
+          "name": "Hot Sausage Poboy - 6 inch",
+          "price": "$9.00"
+        },
+        {
+          "category": "Poboys",
+          "description": "Patton\u2019s famous hot sausage patty. Dressed with mayo, lettuce, tomato and pickles.",
+          "name": "Hot Sausage Poboy - 10 inch",
+          "price": "$12.00"
+        },
+        {
+          "category": "Poboys",
+          "description": "Grilled link smoked sausage. Dressed with mayo, lettuce, tomato and pickles.",
+          "name": "Smoked Sausage Poboy - 6 inch",
+          "price": "$9.00"
+        },
+        {
+          "category": "Poboys",
+          "description": "Grilled link smoked sausage. Dressed with mayo, lettuce, tomato and pickles.",
+          "name": "Smoked Sausage Poboy - 10 inch",
+          "price": "$12.00"
+        },
+        {
+          "category": "Burgers",
+          "description": "Stuffed bleu cheese burger, dressed with garlic aioli, lettuce, tomato and onion on buttered bun \u2022 Add Bacon $1.00",
+          "name": "The Bleu Cheezy",
+          "price": "$14.00"
+        },
+        {
+          "category": "Burgers",
+          "description": "Ground meat and hot sausage blend, garlic aioli, pepper jack cheese, grilled green onions, pickled jalape\u00f1os, with tomato and onion on buttered bun \u2022 Add Bacon $1.00",
+          "name": "The 11th Ward",
+          "price": "$16.00"
+        },
+        {
+          "category": "Burgers",
+          "description": "Ground meat, garlic aioli, three cheese blend, crispy bacon, dressed with lettuce, tomato, pickle on buttered bun.",
+          "name": "The BBQ Bacon",
+          "price": "$15.00"
+        },
+        {
+          "category": "Burgers",
+          "description": "Your classic go-to burger, Ground meat, cheese, lettuce tomato, pickle and mayo on buttered bun.",
+          "name": "The Irish Channel Cheeseburger",
+          "price": "$13.00"
+        },
+        {
+          "category": "Sides",
+          "description": null,
+          "name": "Fries",
+          "price": "$5.00"
+        },
+        {
+          "category": "Sides",
+          "description": null,
+          "name": "Zapps",
+          "price": "$4.00"
+        },
+        {
+          "category": "Sides",
+          "description": null,
+          "name": "Elmer\u2019s Cheewees",
+          "price": "$4.00"
+        },
+        {
+          "category": "Sides",
+          "description": null,
+          "name": "Potato Salad",
+          "price": "$5.00"
+        }
+      ],
+      "key": "the channel",
+      "name": "The Channel",
+      "sourceURL": "https://thechannelneworleans.com/new-orleans-the-channel-food-menu",
+      "verifiedAt": "2026-12-20T21:08:43+00:00"
     },
     {
       "items": [
