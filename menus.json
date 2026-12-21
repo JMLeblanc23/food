@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T13:14:15+00:00",
+  "generatedAt": "2026-12-21T16:35:55+00:00",
   "itemCount": 5401,
   "schemaVersion": 1,
   "venueCount": 88,
@@ -29105,340 +29105,340 @@
     {
       "items": [
         {
-          "category": "Snacks",
+          "category": "SNACKS",
           "description": "with Spiced Saltines",
           "name": "House Pickle Plate",
           "price": "$11"
         },
         {
-          "category": "Snacks",
+          "category": "SNACKS",
           "description": "with Korean Spiced Aioli",
           "name": "Fries",
           "price": "$9"
         },
         {
-          "category": "Snacks",
+          "category": "SNACKS",
           "description": "with Spiced Saltines",
           "name": "Chicken Liver Pate",
           "price": "$10"
         },
         {
-          "category": "Snacks",
+          "category": "SNACKS",
           "description": "with Spiced Saltines",
           "name": "House-Made Pimento",
           "price": "$10"
         },
         {
-          "category": "Smalls",
+          "category": "SMALLS",
           "description": "Daily selection of house-sliced meats and cheeses, toasted focaccia, spiced saltines | Feeds 3-4",
           "name": "Charcuterie + Cheese Board",
           "price": "$45"
         },
         {
-          "category": "Smalls",
+          "category": "SMALLS",
           "description": null,
           "name": "add house pickles",
           "price": "$5"
         },
         {
-          "category": "Smalls",
+          "category": "SMALLS",
           "description": "Gochujang Peanut Sauce, Lime, Cilantro (three per order)",
           "name": "Chicken Satay",
           "price": "$12"
         },
         {
-          "category": "Smalls",
+          "category": "SMALLS",
           "description": "Dusted with Salt, Pepper and Ginger, Thin-Shaved Chilis, Thai Basil",
           "name": "Double-Crunch Salt-n-Peppa Wings",
           "price": "$15"
         },
         {
-          "category": "Smalls",
+          "category": "SMALLS",
           "description": "Kimchi, Beef Bulgogi, Gochujang Aioli, Peanut",
           "name": "Loaded Korean Hot Fries",
           "price": "$16"
         },
         {
-          "category": "Smalls",
+          "category": "SMALLS",
           "description": "Jalapeno, Pickled Shallot, Marcona Almonds, Manchego, Cilantro",
           "name": "Crispy Brussel Sprouts",
           "price": "$15"
         },
         {
-          "category": "Smalls",
-          "description": "Gochujang-Marinated Local Strawberries, Pistachio Butter, Young Spring Greens, Manchego",
+          "category": "SMALLS",
+          "description": "Gochujang-Marinated Local Strawberries, Pistachio Butter, Young Spring Greens, Manchego, Candied Pecans",
           "name": "LA Strawberry Salad",
           "price": "$15"
         },
         {
-          "category": "Smalls",
+          "category": "SMALLS",
           "description": "Roasted Lemon & Garlic Tahini, Fire-Roasted Red Pepper, Olives, Mint",
           "name": "WTFalafel",
           "price": "$15"
         },
         {
-          "category": "Mains",
+          "category": "MAINS",
           "description": "Swiss Cheese, Red Wine Foie Gras Butter, Weiss Guys Brioche Bun",
           "name": "The Will & The Way Burger",
           "price": "$22"
         },
         {
-          "category": "Mains",
+          "category": "MAINS",
           "description": null,
           "name": "make it a double",
           "price": "$7"
         },
         {
-          "category": "Mains",
+          "category": "MAINS",
           "description": "Yellow Corn Grits, Swiss Chard, Ranch",
           "name": "Louisiana Hot Chicken",
           "price": "$24"
         },
         {
-          "category": "Mains",
+          "category": "MAINS",
           "description": "Refried Black Bean, Jack Cheese Crisp, Pickled Red Onion, Valentina, Cotija | Three Per Order",
           "name": "Sweet Potato Al Pastor Tacos",
           "price": "$18"
         },
         {
-          "category": "Mains",
+          "category": "MAINS",
           "description": "Roasted Cauliflower, Vermicelli Noodles, Peanuts, Torn Herbs",
           "name": "Panang Cauliflower Curry",
           "price": "$18"
         },
         {
-          "category": "Sweets",
+          "category": "SWEETS",
           "description": "Graham Cracker, Strawberry Jam Swirl, Lemon & Condensed Milk Custard, Lemonheads",
           "name": "Strawberry Lemonade Icebox Pie",
           "price": "$10"
         },
         {
-          "category": "Sweets",
+          "category": "SWEETS",
           "description": "Chocolate Puddin', Gluten-Free Oreo Crumble, Gummy Worms, Fresh Herbs",
           "name": "Toulouse Dirt Pie",
           "price": "$11"
         },
         {
-          "category": "House Cocktails",
+          "category": "HOUSE COCKTAILS",
           "description": "vodka, blackberry, rosemary & oolong tea-infused vodka, lemon",
-          "name": "Saint George",
+          "name": "SAINT GEORGE",
           "price": "$15"
         },
         {
-          "category": "House Cocktails",
+          "category": "HOUSE COCKTAILS",
           "description": "reposado tequila, aveze aperitif, kiwi, arugula, lime",
-          "name": "All Vibes No Polish",
+          "name": "ALL VIBES NO POLISH",
           "price": "$15"
         },
         {
-          "category": "House Cocktails",
+          "category": "HOUSE COCKTAILS",
           "description": "caravedo quebranta pisco, ginger-lime oleo, creme de peche, lychee, saline",
-          "name": "Clever Girl",
+          "name": "CLEVER GIRL",
           "price": "$15"
         },
         {
-          "category": "House Cocktails",
-          "description": "cheramie blanc, yuzu, orgeat, malort, lemon, jarrito's guava soda",
-          "name": "Match My Freak",
+          "category": "HOUSE COCKTAILS",
+          "description": "rum, yuzu, orgeat, malort, lemon, jarrito's guava soda",
+          "name": "MATCH MY FREAK",
           "price": "$15"
         },
         {
-          "category": "House Cocktails",
+          "category": "HOUSE COCKTAILS",
           "description": "roku gin, shochu, green apple shrub, bitter vermouth, lime, fee foam, chili oil",
-          "name": "Spirited Away",
+          "name": "SPIRITED AWAY",
           "price": "$15"
         },
         {
-          "category": "House Cocktails",
+          "category": "HOUSE COCKTAILS",
           "description": "mezcal, elderflower, lime acid, honey, eucalyptus bitters",
-          "name": "Respect Your Elder",
+          "name": "RESPECT YOUR ELDER",
           "price": "$15"
         },
         {
-          "category": "House Cocktails",
+          "category": "HOUSE COCKTAILS",
           "description": "hennessy VS, cacha\u00e7a, contratto fernet, fig, demerara, caribbean spice bitters",
-          "name": "Figgy Stardust",
+          "name": "FIGGY STARDUST",
           "price": "$15"
         },
         {
-          "category": "House Cocktails",
+          "category": "HOUSE COCKTAILS",
           "description": "Japanese whisky, amaro meletti, cacao, angostura",
-          "name": "Words of Encouragement",
+          "name": "WORDS OF ENCOURAGEMENT",
           "price": "$15"
         },
         {
-          "category": "The Classics",
+          "category": "THE CLASSICS",
           "description": "rum, lime, simple",
-          "name": "Daiquiri",
+          "name": "DAIQUIRI",
           "price": "$12"
         },
         {
-          "category": "The Classics",
+          "category": "THE CLASSICS",
           "description": "bourbon, lemon, honey",
-          "name": "Gold Rush",
+          "name": "GOLD RUSH",
           "price": "$12"
         },
         {
-          "category": "The Classics",
+          "category": "THE CLASSICS",
           "description": "gin, contratto bitter, sweet vermouth",
-          "name": "Negroni",
+          "name": "NEGRONI",
           "price": "$12"
         },
         {
-          "category": "The Classics",
-          "description": "demerara, peychaud's bitters, absinthe",
-          "name": "Armagnac Sazerac",
+          "category": "THE CLASSICS",
+          "description": "demerara, peychaud\u2019s bitters, absinthe",
+          "name": "ARMAGNAC SAZERAC",
           "price": "$12"
         },
         {
-          "category": "The Classics",
+          "category": "THE CLASSICS",
           "description": "raw agave, mole & orange bitters",
-          "name": "Mezcal Old Fashioned",
+          "name": "MEZCAL OLD FASHIONED",
           "price": "$12"
         },
         {
-          "category": "Frozen",
+          "category": "FROZEN",
           "description": "vodka, pampelmousse, lime, peychaud's bitters",
-          "name": "Fancypants Greyhound",
+          "name": "FANCYPANTS GREYHOUND",
           "price": "$7"
         },
         {
-          "category": "Bubbles",
+          "category": "BUBBLES",
           "description": null,
           "name": "House Bubbles",
           "price": "$10 / $30"
         },
         {
-          "category": "White",
+          "category": "WHITE",
           "description": null,
           "name": "House White",
           "price": "$10 / $30"
         },
         {
-          "category": "White",
+          "category": "WHITE",
           "description": null,
           "name": "Plouzeau Touraine, Sauvignon Blanc, FR 2022",
           "price": "$14 / $42"
         },
         {
-          "category": "White",
+          "category": "WHITE",
           "description": null,
           "name": "Domaine Thevenet Macon-Villages, Chardonnay, FR 2022",
           "price": "$15 / $45"
         },
         {
-          "category": "Ros\u00e9 | Orange | Skin Contact",
+          "category": "ROS\u00c9 | ORANGE | SKIN CONTACT",
           "description": null,
           "name": "House Ros\u00e9",
           "price": "$10 / $30"
         },
         {
-          "category": "Ros\u00e9 | Orange | Skin Contact",
+          "category": "ROS\u00c9 | ORANGE | SKIN CONTACT",
           "description": null,
           "name": "Dopff & Irion Cremant d'Alsace, Pinot Noir, FR NV",
           "price": "$14 / $42"
         },
         {
-          "category": "Red",
+          "category": "RED",
           "description": null,
           "name": "House Red",
           "price": "$10 / $30"
         },
         {
-          "category": "Red",
+          "category": "RED",
           "description": null,
           "name": "Familia Furlotti, Malbec, Mendoza AR 2018",
           "price": "$12 / $36"
         },
         {
-          "category": "Red",
+          "category": "RED",
           "description": null,
           "name": "Le Babbler, Bordeaux, FR 2019",
           "price": "$14 / $42"
         },
         {
-          "category": "Beer",
+          "category": "BEER",
           "description": null,
           "name": "Michelob Ultra, Lager",
           "price": "$6"
         },
         {
-          "category": "Beer",
+          "category": "BEER",
           "description": null,
           "name": "High Life (7 oz), Lager",
           "price": "$2"
         },
         {
-          "category": "Beer",
+          "category": "BEER",
           "description": null,
           "name": "Modelo (16 oz), Lager",
           "price": "$5"
         },
         {
-          "category": "Beer",
+          "category": "BEER",
           "description": null,
           "name": "Urban South Holy Roller, IPA",
           "price": "$7"
         },
         {
-          "category": "Beer",
+          "category": "BEER",
           "description": null,
           "name": "Skater Aid, Pilsner",
           "price": "$7"
         },
         {
-          "category": "Beer",
+          "category": "BEER",
           "description": null,
           "name": "St. Arnold, Cider",
           "price": "$6"
         },
         {
-          "category": "Beer",
+          "category": "BEER",
           "description": null,
           "name": "Nutrl, Assorted Hard Seltzer",
           "price": "$9"
         },
         {
-          "category": "Beer",
+          "category": "BEER",
           "description": null,
           "name": "Athletic Brewing Co., Assorted N/A",
           "price": "$7"
         },
         {
-          "category": "Beer",
+          "category": "BEER",
           "description": null,
           "name": "Gnarly Barley Jucifer, IPA (DRAUGHT)",
           "price": "$8"
         },
         {
-          "category": "Beer",
+          "category": "BEER",
           "description": null,
           "name": "Paradise Park Light, Lager (DRAUGHT)",
           "price": "$5"
         },
         {
-          "category": "Daily | 3 PM - 7 PM",
+          "category": "DAILY | 3 PM - 7 PM",
           "description": "any well spirit + any beer",
-          "name": "Shot + Beer",
+          "name": "SHOT + BEER",
           "price": "$8"
         },
         {
-          "category": "Daily | 3 PM - 7 PM",
+          "category": "DAILY | 3 PM - 7 PM",
           "description": "bubbles, white, rose, red",
-          "name": "House Wine",
+          "name": "HOUSE WINE",
           "price": "$7"
         },
         {
-          "category": "Daily | 3 PM - 7 PM",
+          "category": "DAILY | 3 PM - 7 PM",
           "description": "ask about our rotating selection",
-          "name": "Frozen",
+          "name": "FROZEN",
           "price": "$5"
         }
       ],
       "key": "the will the way",
       "name": "The Will & The Way",
       "sourceURL": "https://www.thewillandtheway.com/menu",
-      "verifiedAt": "2026-11-04T20:14:06+00:00"
+      "verifiedAt": "2026-12-21T16:35:29+00:00"
     },
     {
       "items": [
