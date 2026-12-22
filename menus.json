@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-22T20:20:49+00:00",
-  "itemCount": 5474,
+  "generatedAt": "2026-12-22T23:57:21+00:00",
+  "itemCount": 5529,
   "schemaVersion": 1,
-  "venueCount": 89,
+  "venueCount": 90,
   "venues": [
     {
       "items": [
@@ -31163,6 +31163,344 @@
     {
       "items": [
         {
+          "category": "NOT TACOS",
+          "description": null,
+          "name": "Chips + Salsa Tatemado (Charred Tomato)",
+          "price": "5"
+        },
+        {
+          "category": "NOT TACOS",
+          "description": null,
+          "name": "Chips + Salsa Cremosa (Fresh Green with Avocado)",
+          "price": "5"
+        },
+        {
+          "category": "NOT TACOS",
+          "description": null,
+          "name": "Chips + Guacamole",
+          "price": "10"
+        },
+        {
+          "category": "NOT TACOS",
+          "description": null,
+          "name": "Queso Fundido w/ Chorizo",
+          "price": "13"
+        },
+        {
+          "category": "NOT TACOS",
+          "description": null,
+          "name": "Queso Fundido w/ Mushrroms",
+          "price": "13"
+        },
+        {
+          "category": "NOT TACOS",
+          "description": null,
+          "name": "Quesabirria (Braised Brisket, Chihuaha Cheese, Consomm\u00e9)",
+          "price": "13"
+        },
+        {
+          "category": "NOT TACOS",
+          "description": null,
+          "name": "Shrimp Quesadilla (Rajas de Poblano, Jack Cheese, Shrimp Consomm\u00e9)",
+          "price": "15"
+        },
+        {
+          "category": "NOT TACOS",
+          "description": null,
+          "name": "Coctel De Camarones (Shrimp Ceviche)",
+          "price": "12"
+        },
+        {
+          "category": "NOT TACOS",
+          "description": null,
+          "name": "The Original Tijuana Caesar Salad",
+          "price": "10"
+        },
+        {
+          "category": "NOT TACOS",
+          "description": null,
+          "name": "The Original Tijuana Caesar Salad with Oritz Anchovies",
+          "price": "13"
+        },
+        {
+          "category": "NOT TACOS",
+          "description": null,
+          "name": "Picadillo Empanada ((Seasoned Ground Beef, Crema, Pickled Onions, Hot Sauce)",
+          "price": "10"
+        },
+        {
+          "category": "NOT TACOS",
+          "description": null,
+          "name": "Elote (Corn on the Cob)",
+          "price": "7"
+        },
+        {
+          "category": "NOT TACOS",
+          "description": null,
+          "name": "Pinto Beans & Bacon",
+          "price": "5"
+        },
+        {
+          "category": "TACOS",
+          "description": "Salsa Tatemado, Cilantro, Onion",
+          "name": "Beef Barbacoa",
+          "price": "5"
+        },
+        {
+          "category": "TACOS",
+          "description": "Achiote Marinated Pork Shoulder, Habanero, Pickled Onions",
+          "name": "Conchinita Pibil",
+          "price": "5"
+        },
+        {
+          "category": "TACOS",
+          "description": "Crema, Cotija, Cilantro, Onion",
+          "name": "Chicken Tinga",
+          "price": "5"
+        },
+        {
+          "category": "TACOS",
+          "description": "Chipotle Mayo, Cabbage, Cilantro, Spicy Pickled Onions",
+          "name": "Fried Fish",
+          "price": "5"
+        },
+        {
+          "category": "TACOS",
+          "description": "Salsa Macha, Crema, Cotija, Cilantro",
+          "name": "Sweet Potato",
+          "price": "5"
+        },
+        {
+          "category": "TACOS",
+          "description": "Marinated Picanha, Salsa Cremosa, Pico De Gallo",
+          "name": "Two Steak Tacos Tijuana Style",
+          "price": "15"
+        },
+        {
+          "category": "TACOS",
+          "description": "Sikil Pak, Cilantro, Onion, Sesame Seed, Mean Green Hot Sauce",
+          "name": "Cauliflower",
+          "price": "5"
+        },
+        {
+          "category": "TACOS",
+          "description": "Valentina Mayo, Pico de Gallo, Romaine Lettuce)",
+          "name": "Fried Gulf Shrimp",
+          "price": "5"
+        },
+        {
+          "category": "COLD DRINKS",
+          "description": null,
+          "name": "Mexican Coke",
+          "price": "4"
+        },
+        {
+          "category": "COLD DRINKS",
+          "description": null,
+          "name": "Diet Coke",
+          "price": "3"
+        },
+        {
+          "category": "COLD DRINKS",
+          "description": null,
+          "name": "Topo Chico",
+          "price": "4"
+        },
+        {
+          "category": "COLD DRINKS",
+          "description": null,
+          "name": "Mountain Valley Still Water",
+          "price": "4"
+        },
+        {
+          "category": "COLD DRINKS",
+          "description": null,
+          "name": "Agua De Jamaica",
+          "price": "4"
+        },
+        {
+          "category": "COLD DRINKS",
+          "description": null,
+          "name": "Horchata",
+          "price": "4"
+        },
+        {
+          "category": "COLD DRINKS",
+          "description": null,
+          "name": "Limeaid",
+          "price": "4"
+        },
+        {
+          "category": "COLD DRINKS",
+          "description": null,
+          "name": "Congregation Cold Brew",
+          "price": "4"
+        },
+        {
+          "category": "NOT MARGARITAS",
+          "description": "Resposado Tequila, Black Currant, Lime, Ginger Beer",
+          "name": "El Diablo",
+          "price": "12"
+        },
+        {
+          "category": "NOT MARGARITAS",
+          "description": "Organic Blanco Tequila, Lime, Grapefruit Soda, Salt",
+          "name": "La Paloma",
+          "price": "12"
+        },
+        {
+          "category": "NOT MARGARITAS",
+          "description": "Mal Bien Mezcal, Resposado Tequila, Aromatic Bitters",
+          "name": "Oaxacan Old Fashioned",
+          "price": "12"
+        },
+        {
+          "category": "NOT MARGARITAS",
+          "description": "Mal Bien Mezcal, Campari, Sweet Vermouth",
+          "name": "Mezcal Negroni",
+          "price": "13"
+        },
+        {
+          "category": "MARGARITAS",
+          "description": "Blanco Tequila, Blood Orange Liqueur, Lime, Ancho Salt",
+          "name": "Frozen Margarita",
+          "price": "11"
+        },
+        {
+          "category": "MARGARITAS",
+          "description": "Organic Blanco Tequila, Orange Liqueur, Lime, Salt",
+          "name": "Vals Margarita",
+          "price": "12"
+        },
+        {
+          "category": "MARGARITAS",
+          "description": "Mijenta Blanco Tequila, Lime, Agave",
+          "name": "Mijenta Tommy's Margarita",
+          "price": "13"
+        },
+        {
+          "category": "MARGARITAS",
+          "description": "Del Maguey Vida, Lime, Agave",
+          "name": "Mezcal Margarita",
+          "price": "14"
+        },
+        {
+          "category": "MARGARITAS",
+          "description": "ArteNOM S\u00e9leccion 1579, Lime, Agave",
+          "name": "Baller Margarita",
+          "price": "17"
+        },
+        {
+          "category": "BEER DRINKS",
+          "description": "Fresh Squeezed Lime, Salt, Modelo Especial",
+          "name": "Chelada",
+          "price": "6"
+        },
+        {
+          "category": "BEER DRINKS",
+          "description": "Mix of Hot Sauces, Ancho Salt, Modelo Especial",
+          "name": "Michelada",
+          "price": "7"
+        },
+        {
+          "category": "BEER DRINKS",
+          "description": "Clamato, Mix of Hot Sauces, Modelo",
+          "name": "Clamato Michelada",
+          "price": "8"
+        },
+        {
+          "category": "BEER",
+          "description": null,
+          "name": "Tecate",
+          "price": "4"
+        },
+        {
+          "category": "BEER",
+          "description": null,
+          "name": "Corona Familiar",
+          "price": "5"
+        },
+        {
+          "category": "BEER",
+          "description": null,
+          "name": "Modelo Especial",
+          "price": "5"
+        },
+        {
+          "category": "BEER",
+          "description": null,
+          "name": "Modelo Negra",
+          "price": "5"
+        },
+        {
+          "category": "BEER",
+          "description": null,
+          "name": "Pacifico",
+          "price": "5"
+        },
+        {
+          "category": "BEER",
+          "description": null,
+          "name": "Victoria",
+          "price": "5"
+        },
+        {
+          "category": "BEER",
+          "description": null,
+          "name": "Bohemia",
+          "price": "6"
+        },
+        {
+          "category": "SHOT & BEER",
+          "description": null,
+          "name": "Tecate & Vida",
+          "price": "7"
+        },
+        {
+          "category": "WINE BY THE GLASS - WHITE",
+          "description": null,
+          "name": "L.A. Cetto (Chardonay)",
+          "price": "8"
+        },
+        {
+          "category": "WINE BY THE GLASS - RED",
+          "description": null,
+          "name": "Domaine de la Patience (Red Blend)",
+          "price": "8"
+        },
+        {
+          "category": "WINE BY THE GLASS - ROS\u00c9",
+          "description": null,
+          "name": "Domaine de la Patience (Grenache/Cinsault)",
+          "price": "8"
+        },
+        {
+          "category": "HAPPY HOUR",
+          "description": null,
+          "name": "Vals Margarita or Frozen Margarita",
+          "price": "6"
+        },
+        {
+          "category": "HAPPY HOUR",
+          "description": null,
+          "name": "Ranchwater (Tequila & Soda)",
+          "price": "6"
+        },
+        {
+          "category": "HAPPY HOUR",
+          "description": null,
+          "name": "Tecate & Tapatio Tequila",
+          "price": "5"
+        }
+      ],
+      "key": "vals",
+      "name": "Vals",
+      "sourceURL": "https://www.valsnola.com/menu",
+      "verifiedAt": "2026-12-22T23:56:45+00:00"
+    },
+    {
+      "items": [
+        {
           "category": "Appetizers",
           "description": "with a side of red sauce",
           "name": "Fried Eggplant Sticks",
@@ -31556,7 +31894,7 @@
       "key": "venezia",
       "name": "Venezia",
       "sourceURL": "https://www.venezianeworleans.com/menus",
-      "verifiedAt": "2026-11-06T23:39:28+00:00"
+      "verifiedAt": "2026-12-22T23:56:45+00:00"
     },
     {
       "items": [
