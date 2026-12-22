@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-22T13:40:55+00:00",
-  "itemCount": 5401,
+  "generatedAt": "2026-12-22T17:19:26+00:00",
+  "itemCount": 5389,
   "schemaVersion": 1,
   "venueCount": 88,
   "venues": [
@@ -30293,6 +30293,12 @@
     {
       "items": [
         {
+          "category": "Original Taste of 1856 Table d'Hote",
+          "description": "Five-course experience; priced at $32 per person plus cost of selected entr\u00e9e. Courses: Demi Shrimp Remoulade, Gumbo du Jour, Traditional Brisket Appetizer, Choice of Entr\u00e9e, Bread Pudding.",
+          "name": "Original Taste of 1856 Table d'Hote",
+          "price": "32"
+        },
+        {
           "category": "Starters",
           "description": "Louisiana blue crab claws, worcestershire, cracked pepper, lemon, butter",
           "name": "BBQ Crab Claws",
@@ -30486,111 +30492,33 @@
         },
         {
           "category": "$18.56 Menu",
-          "description": "Gumbo du Jour or Demi Caesar Salad",
-          "name": "First Course (choice of...)",
-          "price": null
+          "description": "Special brunch priced in honor of founding year 1856. First Course: Gumbo du Jour or Demi Caesar Salad; Second Course: Tujague's Breakfast (bacon, grits, poached egg, bernaise sauce and biscuit).",
+          "name": "$18.56 Menu",
+          "price": "18.56"
         },
         {
-          "category": "$18.56 Menu",
-          "description": "Tujague's Breakfast: bacon, grits, poached egg, bernaise sauce and biscuit",
-          "name": "Second Course",
-          "price": null
+          "category": "R\u00e9veillon",
+          "description": "Four-course menu available December 1st through 24th. First Course (choice): BBQ Crab Claws, Crabmeat Au Gratin, or Corn & Crab Bisque; Second Course: Fall Harvest Salad; Third Course (choice): Gulf Fish, Pork Osso Bucco, Duck Confit, or Short Rib; Fourth Course (choice): Creme Brulee or White Chocolate Bread Pudding.",
+          "name": "R\u00e9veillon Menu",
+          "price": "62"
         },
         {
-          "category": "Drinks",
-          "description": "Tujague's Sparkling, Tujague's Chardonnay, Tujague's Cabernet Sauvignon, Ros\u00e9 of the day",
-          "name": "Wine",
-          "price": "6 / 20"
+          "category": "Christmas Day",
+          "description": "Three-course dinner. First Course (choice): Harvest Salad or Corn & Crab Bisque; Second Course (choice): Gulf Fish, Duck Confit, Short Rib, or Pork Osso Bucco; Third Course: Bread Pudding with praline sauce.",
+          "name": "Christmas Day Menu",
+          "price": "68"
         },
         {
-          "category": "Drinks",
-          "description": "Marigny Mai Tai, Old-Fashioned, Paloma, French 75, Cosmopolitan",
-          "name": "Cocktails",
-          "price": "7"
-        },
-        {
-          "category": "Drinks",
-          "description": "Michelob Ultra, Miller Lite, Bud Lite, Urban South 'Paradise Park', Gnarly Barley 'Jucifer', High Noon Vodka Seltzer",
-          "name": "Beer & Seltzers",
-          "price": "4"
-        },
-        {
-          "category": "Snacks",
-          "description": "Parmesan cheese crust, Creole tomato pur\u00e9e",
-          "name": "Eggplant Pomodoro",
-          "price": "10"
-        },
-        {
-          "category": "Snacks",
-          "description": "Groud Beef, trinity, jalape\u00f1o aioli",
-          "name": "Cajun Meat Pie",
-          "price": "12"
-        },
-        {
-          "category": "Snacks",
-          "description": "Spicy chicken, Creole-honey mayo, Leidenheimer bread",
-          "name": "Mini Chicken Po-boy",
-          "price": "11"
-        },
-        {
-          "category": "Snacks",
-          "description": "Boudin, crawfish, trinity, pepper jelly",
-          "name": "Cajun Wontons",
-          "price": "10"
-        },
-        {
-          "category": "Snacks",
-          "description": "Bacon-wrapped jalape\u00f1o stuffed with local boudin & cream cheese",
-          "name": "Boudin Pepper",
-          "price": "12"
-        },
-        {
-          "category": "Thanksgiving First Course",
-          "description": "mixed greens, spiced pecans, apples, dried cranberries, sugar cane vinaigrette",
-          "name": "Harvest Salad",
-          "price": null
-        },
-        {
-          "category": "Thanksgiving First Course",
-          "description": null,
-          "name": "Corn and Crab Soup",
-          "price": null
-        },
-        {
-          "category": "Thanksgiving Second Course",
-          "description": "roasted turkey, gravy, cornbread stuffing, green beans, mashed potatoes",
-          "name": "Traditional Turkey Dinner",
-          "price": null
-        },
-        {
-          "category": "Thanksgiving Second Course",
-          "description": "braised short rib with bordelaise sauce and cheesy polenta",
-          "name": "Short Rib",
-          "price": null
-        },
-        {
-          "category": "Thanksgiving Second Course",
-          "description": "topped with crabmeat, cremini mushrooms and lemon butter",
-          "name": "Gulf Fish",
-          "price": null
-        },
-        {
-          "category": "Thanksgiving Third Course",
-          "description": "with praline sauce",
-          "name": "Bread Pudding",
-          "price": null
-        },
-        {
-          "category": "Christmas First Course",
-          "description": null,
-          "name": "Corn & Crab Bisque",
-          "price": null
+          "category": "New Year's Eve",
+          "description": "Four-course dinner. Welcome Bite: Fried Oyster with creme fraiche and caviar; First Course (choice): Jumbo Lump Crab Cake, Lobster Chopped Salad, or Pork and Duck Terrine; Second Course: Duck and Andouille Gumbo; Third Course (choice): Lamb Chops, Filet Mignon, or American Red Snapper; Fourth Course (choice): Housemade Cheesecake or Chocolate Bread Pudding.",
+          "name": "New Year's Eve Menu",
+          "price": "125"
         }
       ],
       "key": "tujagues",
       "name": "Tujague's Restaurant",
       "sourceURL": "https://tujaguesrestaurant.com/menus/",
-      "verifiedAt": "2026-11-06T13:12:46+00:00"
+      "verifiedAt": "2026-12-22T17:18:54+00:00"
     },
     {
       "items": [
